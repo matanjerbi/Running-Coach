@@ -154,6 +154,18 @@ public class MainActivity extends ComponentActivity {
             }
             try { startActivity(Intent.makeMainSelectorActivity(Intent.ACTION_MAIN, Intent.CATEGORY_APP_MUSIC).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)); } catch (Exception ignored) {}
         }
+        /** שם העיר לכרטיס הסיכום */
+        @SuppressWarnings("deprecation")
+        @JavascriptInterface public void place(String id, double lat, double lon) {
+            new Thread(() -> {
+                try {
+                    List<android.location.Address> l = new android.location.Geocoder(MainActivity.this, new Locale("he", "IL")).getFromLocation(lat, lon, 1);
+                    if (l == null || l.isEmpty()) return;
+                    String n = l.get(0).getLocality(); if (n == null) n = l.get(0).getSubAdminArea();
+                    if (n != null) js("window.onPlace&&onPlace(" + JSONObject.quote(id) + "," + JSONObject.quote(n) + ")");
+                } catch (Exception ignored) {}
+            }).start();
+        }
         /** תמונת הסיכום: שיתוף (וואטסאפ, אינסטגרם וכו') או שמירה לגלריה */
         @JavascriptInterface public void image(String b64, String how) {
             try {
