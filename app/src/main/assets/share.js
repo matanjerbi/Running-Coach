@@ -31,7 +31,7 @@
     const z = Math.max(3, Math.min(19, Math.round(Math.log2(sc / 256) - .95))), n = 2 ** z, ts = sc / n, jobs = [];
     for (let tx = Math.floor((rc.x - ox) / ts); tx * ts + ox < rc.x + rc.w; tx++) for (let ty = Math.floor((rc.y - oy) / ts); ty * ts + oy < rc.y + rc.h; ty++) { const u = `https://tile.openstreetmap.org/${z}/${tx}/${ty}.png`; jobs.push((st.tiles[u] = st.tiles[u] || img(u)).then(i => [i, tx, ty], () => { delete st.tiles[u]; return null; })); }
     const T = (await Promise.all(jobs)).filter(Boolean); st.mapFail = !T.length;
-    g.imageSmoothingQuality = 'high'; g.filter = o.night ? 'invert(1) hue-rotate(180deg) brightness(.95) contrast(.82) saturate(.7)' : 'saturate(1.25) contrast(1.04)';
+    g.imageSmoothingQuality = 'high'; g.filter = o.night ? 'invert(1) hue-rotate(180deg) brightness(1.35) contrast(.85) saturate(.7)' : 'saturate(1.25) contrast(1.04)';
     for (const [i, tx, ty] of T) { const x0 = Math.floor(tx * ts + ox), y0 = Math.floor(ty * ts + oy); g.drawImage(i, x0, y0, Math.floor((tx + 1) * ts + ox) - x0, Math.floor((ty + 1) * ts + oy) - y0); }
     g.filter = 'none';
     if (o.night) { g.fillStyle = 'rgba(24,64,120,.26)'; g.fillRect(rc.x, rc.y, rc.w, rc.h); }
@@ -74,6 +74,7 @@
     if (has && style !== 'photo' && st.speed) { const x = W - 44 - 330, y = cy - 92; g.save(); g.shadowColor = 'rgba(10,20,30,.3)'; g.shadowBlur = 18; rr(g, x, y, 330, 62, 31); g.fillStyle = bg; g.fill(); g.restore(); text(g, 'לאט', x + 302, y + 41, 30, { f: 'Assistant', c: fg }); text(g, 'מהר', x + 28, y + 41, 30, { f: 'Assistant', a: 'left', c: fg }); const l = g.createLinearGradient(x + 240, 0, x + 92, 0); [0, 1, 2, 3].forEach(i => l.addColorStop(i / 3, ramp(i / 3))); g.fillStyle = l; rr(g, x + 92, y + 25, 148, 13, 7); g.fill(); }
     if (has && !st.mapFail) { const y = H - 36; g.font = '600 24px Assistant'; const m = g.measureText('© OpenStreetMap').width; g.fillStyle = 'rgba(255,255,255,.75)'; rr(g, 34, y - 26, m + 24, 36, 8); g.fill(); text(g, '© OpenStreetMap', 46, y, 24, { f: 'Assistant', w: 600, a: 'left', d: 'ltr' }); }
     cv.width = W; cv.height = H; cv.getContext('2d').drawImage(g.canvas, 0, 0);
+    cv.setAttribute('aria-label', `כרטיס ריצה, אריחי מפה: ${has ? Object.keys(st.tiles).length : 0}, ${st.mapFail ? 'המפה לא נטענה' : 'המפה נטענה'}, ${r.place || 'בלי שם עיר'}`); cv.setAttribute('role', 'img');
     const m = $('#shmsg'); if (m) m.textContent = has && st.mapFail ? 'המפה לא נטענה. צריך אינטרנט.' : gps && !has ? 'המסלול קצר מדי להסתרה. בטל אותה כדי לראות אותו.' : style === 'photo' && has ? 'אפשר לגרור את המפה על התמונה' : '';
   }
 

@@ -49,13 +49,13 @@ const V = {
     <div class="lane ${P.isAdv(S) ? 'now' : ''}"><span class="num">+</span><span><b>המשך בלי סוף</b><span class="small mute">האצות, עליות, קצב, אינטרוולים וריצה ארוכה עד 70 דקות. שבוע קל כל שבוע רביעי.</span></span></div>`;
   },
   log() {
-    if (!S.runs.length) return `<h1>הריצות שלך</h1><p class="mute" style="margin-top:12px">אחרי הריצה הראשונה יופיעו כאן המסלול, גרף הדופק וההתקדמות.</p>`;
+    if (!S.runs.length) return `<h1>הריצות שלך</h1><p class="mute" style="margin-top:12px">אחרי הריצה הראשונה יופיעו כאן המסלול, גרף הדופק וההתקדמות.</p><button class="btn line sm" style="margin-top:20px" data-a="demoAdd">להכניס ריצות דמה</button><p class="mute small" style="margin-top:10px">כדי לראות איך הכול נראה. אפשר למחוק את כולן בלחיצה.</p>`;
     const b = S.runs.map(r => ({ d: r.start, v: P.beats(r) })).filter(x => x.v).slice(0, 20).reverse(), vo = S.runs.filter(r => r.vo2).slice(0, 5), rec = S.runs.filter(r => r.recovery > 0).slice(0, 20).reverse().map(r => ({ v: r.recovery }));
-    return `<h1>הריצות שלך</h1>
+    return `<h1>הריצות שלך</h1>${S.runs.some(r => r.demo) ? '<div class="note">מוצגות גם ריצות דמה. הן לא משפיעות על התוכנית.<button class="btn dark sm" style="margin-top:10px" data-a="demoDel">למחוק את ריצות הדמה</button></div>' : ''}
     ${b.length > 1 ? `<h2>פעימות לקילומטר</h2><p class="mute small">כמה פעימות לב עולה לך כל קילומטר ריצה. יורד? הכושר עולה.</p>${spark(b)}` : ''}
     ${rec.length > 1 ? `<h2>התאוששות בדקה</h2><p class="mute small">בכמה פעימות הדופק יורד בדקה הראשונה של ההליכה. גבוה יותר טוב יותר.</p>${spark(rec)}` : ''}
     ${vo.length ? `<h2>צריכת חמצן מרבית</h2><div class="rows"><div><span>הערכה לפי קצב ודופק, ממוצע ${vo.length} ריצות אחרונות</span><span class="num">${Math.round(vo.reduce((a, r) => a + r.vo2, 0) / vo.length)}</span></div></div>` : ''}
-    <h2>יומן</h2><div class="rows">${S.runs.map(r => `<button data-a="run:${r.id}"><span><b>${dateHe(r.start)}</b><span class="small mute">${esc(r.meta.title || 'ריצה')}${r.effort ? '' : ' · לא סומן איך היה'}</span></span><span class="num">${km(r.dist)}</span></button>`).join('')}</div>`;
+    <h2>יומן</h2><div class="rows">${S.runs.map(r => `<button data-a="run:${r.id}"><span><b>${dateHe(r.start)}</b><span class="small mute">${r.demo ? 'דמה · ' : ''}${esc(r.meta.title || 'ריצה')}${r.effort ? '' : ' · לא סומן איך היה'}</span></span><span class="num">${km(r.dist)}</span></button>`).join('')}</div>`;
   },
   strength() {
     const f = P.strengthPhase(S), wk = S.strength.filter(t => t > P.addDays(Date.now(), -6)).length, today = S.strength.some(t => P.day(t) === P.day(Date.now()));
@@ -73,6 +73,7 @@ const V = {
     <p>קול</p><div class="pick" style="grid-template-columns:1fr 1fr">${['מוקלט', 'הקול של הטלפון'].map((t, k) => `<button class="${+p.phoneVoice === k ? 'on' : ''}" data-a="vtype:${k}">${t}</button>`).join('')}</div>
     <button class="btn dark sm" data-a="test">להשמיע דוגמה</button>
     <h2>צמיד</h2><div class="rows" id="hrbox"></div><h2>גרמין</h2>${healthBlock()}
+    <h2>ריצות דמה</h2><p class="mute">כמה ריצות לדוגמה, כדי לבדוק איך המפה והסיכום נראים. לא משפיעות על התוכנית.</p><button class="btn line sm" style="margin-top:12px" data-a="${S.runs.some(r => r.demo) ? 'demoDel' : 'demoAdd'}">${S.runs.some(r => r.demo) ? 'למחוק את ריצות הדמה' : 'להכניס ריצות דמה'}</button>
     <p class="mute small" style="margin-top:26px">גרסה ${N.version()}. הקריינות נוצרה במודל Phonikud, לשימוש לא מסחרי. מפה: תורמי OpenStreetMap. האפליקציה אינה תחליף לייעוץ רפואי.</p>`;
   },
 };
@@ -186,7 +187,7 @@ ACT.run = id => {
 const fb = {};
 const fbForm = r => { fb.e = fb.p = null; return `<div style="background:var(--card);border-radius:14px;padding:18px 16px;margin:18px 0"><b>איך היה?</b><div class="pick c4" data-g="e">${['קל', 'טוב', 'קשה', 'קשה מדי'].map((t, i) => `<button data-a="fb:e:${i + 1}">${t}</button>`).join('')}</div><b>כאב?</b><div class="pick c3" data-g="p">${['אין', 'קל', 'משמעותי'].map((t, i) => `<button data-a="fb:p:${i}">${t}</button>`).join('')}</div><button class="btn dark sm" data-a="sendFb:${r.id}">לעדכן את התוכנית</button></div>`; };
 ACT.fb = (g, v, b) => { fb[g] = +v; b.parentNode.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); };
-ACT.sendFb = id => { if (fb.e == null || fb.p == null) { N.vibrate(60); return openSheet(`<h1>חסר סימון</h1><p style="margin:10px 0 20px">סמן גם איך היה וגם אם כאב. לפי זה נקבעת הריצה הבאה.</p><button class="btn dark" data-a="close">הבנתי</button>`); } const r = S.runs.find(x => x.id === id); r.effort = fb.e; r.painLevel = fb.p; r.result = P.feedback(S, r, fb.e, fb.p); save(); ACT.run(id); };
+ACT.sendFb = id => { if (fb.e == null || fb.p == null) { N.vibrate(60); return openSheet(`<h1>חסר סימון</h1><p style="margin:10px 0 20px">סמן גם איך היה וגם אם כאב. לפי זה נקבעת הריצה הבאה.</p><button class="btn dark" data-a="close">הבנתי</button>`); } const r = S.runs.find(x => x.id === id); r.effort = fb.e; r.painLevel = fb.p; if (r.demo) { const c = JSON.parse(JSON.stringify(S)); r.result = P.feedback(c, { ...r, meta: { key: P.session(c).key } }, fb.e, fb.p); } else r.result = P.feedback(S, r, fb.e, fb.p); save(); ACT.run(id); };
 ACT.back = () => { tab = 'log'; render(); };
 ACT.delAsk = id => openSheet(`<h1>למחוק?</h1><p style="margin:10px 0 20px">הריצה תימחק מהיומן ואי אפשר לשחזר אותה.</p><button class="btn" data-a="del:${id}">למחוק</button><button class="btn line" data-a="close">ביטול</button>`);
 ACT.del = id => { N.deleteRun(id); S.runs = S.runs.filter(r => r.id !== id); save(); closeSheet(); ACT.back(); };

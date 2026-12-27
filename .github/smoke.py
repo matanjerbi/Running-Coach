@@ -10,8 +10,10 @@ def nodes():
     try: return [(n.get("text") or n.get("content-desc") or "", list(map(int, re.findall(r"\d+", n.get("bounds"))))) for n in E.fromstring(x[x.index("<"):]).iter("node")]
     except Exception: return []
 def tap(t, wait=25):
+    ex = t.startswith("="); t = t.lstrip("=")
     for _ in range(wait // 3):
         L = nodes()
+        if ex: L = [x for x in L if x[0].strip() == t][::-1]
         for s, b in L:
             if s == "Wait": adb("shell", "input", "tap", str((b[0]+b[2])//2), str((b[1]+b[3])//2))
         for s, b in L:
@@ -21,7 +23,7 @@ def tap(t, wait=25):
     print("NOT FOUND", t, [s for s, _ in nodes() if s][:40])
 adb("shell", "settings", "put", "global", "hide_error_dialogs", "1"); time.sleep(45); adb("logcat", "-c"); adb("install", "-g", "RunningCoach.apk"); adb("emu", "geo", "fix", "34.8338", "32.0840")
 adb("shell", "am", "start", "-n", PKG + "/.MainActivity"); time.sleep(15); shot("1-open")
-tap("פחות משתי"); tap("לתוכנית שלי"); shot("2-today"); tap("יוצאים לרוץ"); time.sleep(2); shot("3-pre"); tap("להתחיל בלי")
+tap("פחות משתי"); tap("לתוכנית שלי"); shot("2-today"); tap("=ריצות"); tap("להכניס ריצות דמה"); time.sleep(2); shot("2a-demo"); tap("לולאה בפארק"); time.sleep(6); shot("2b-demo-run"); tap("תמונה לסטטוס"); time.sleep(12); shot("2c-card"); tap("=סגירה"); tap("=ריצות"); tap("למחוק את ריצות הדמה"); shot("2d-deleted"); tap("=היום"); tap("יוצאים לרוץ"); time.sleep(2); shot("3-pre"); tap("להתחיל בלי")
 for i in range(14): adb("emu", "geo", "fix", str(34.8338 + i * .00004), "32.0840"); time.sleep(1.5)
 shot("4-live"); tap("מפה"); time.sleep(4); shot("4b-map"); tap("שעון"); tap("לשלב הבא"); time.sleep(3); shot("5-run")
 adb("shell", "input", "keyevent", "26")

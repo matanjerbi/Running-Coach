@@ -87,6 +87,7 @@ public class MainActivity extends ComponentActivity {
         @JavascriptInterface public String loadState() { return Store.read(new File(getFilesDir(), "state.json")); }
         @JavascriptInterface public void saveState(String s) { Store.write(new File(getFilesDir(), "state.json"), s); }
         @JavascriptInterface public String loadRun(String id) { return id.matches("\\d+") ? Store.read(new File(RunService.runs(MainActivity.this), id + ".json")) : ""; }
+        @JavascriptInterface public void saveRun(String id, String s) { if (id.matches("\\d+")) Store.write(new File(RunService.runs(MainActivity.this), id + ".json"), s); }
         @JavascriptInterface public void deleteRun(String id) { if (id.matches("\\d+")) new File(RunService.runs(MainActivity.this), id + ".json").delete(); }
         /** ריצות שנשמרו בדיסק, כולל ריצה שנקטעה כי המערכת סגרה את האפליקציה */
         @JavascriptInterface public String runIds() {
