@@ -146,13 +146,14 @@ ACT.start = () => {
 /* ---- הריצה ---- */
 const PH = { warm: 'חימום', run: 'ריצה', walk: 'הליכה', cool: 'שחרור' }, KD = { fast: 'מהר', hill: 'עלייה', tempo: 'קצב' };
 function live() {
-  if (!$('.live')) { const d = document.createElement('section'); d.className = 'live warm'; d.innerHTML = `<div class="phase num"><span id="ph"></span><small id="rp"></small></div><div id="mini"></div><div class="clock num" id="ck"></div><div class="say" id="sy" aria-live="polite"></div><div id="hrb"></div><div class="trio"><div><div class="num" id="lh"></div><span>דופק</span></div><div><div class="num" id="lp"></div><span>דק׳ לק״מ</span></div><div><div class="num" id="ld"></div><span>ק״מ</span></div></div><div class="music"><button data-a="media:prev">הקודם</button><button data-a="media:play">נגן / עצור</button><button data-a="media:next">הבא</button></div><div class="ctl" id="ctl"></div>`; document.body.append(d); }
+  if (!$('.live')) { const d = document.createElement('section'); d.className = 'live warm'; d.innerHTML = `<div class="phase num"><span id="ph"></span><small id="rp"></small><button id="lmbtn" class="mbtn" data-a="lmap">מפה</button></div><div id="mini"></div><div class="clock num" id="ck"></div><div id="lmwrap"><div id="lmap"></div><b id="lapn"></b></div><div class="say" id="sy" aria-live="polite"></div><div id="hrb"></div><div class="trio"><div><div class="num" id="lh"></div><span>דופק</span></div><div><div class="num" id="lp"></div><span>דק׳ לק״מ</span></div><div><div class="num" id="ld"></div><span>ק״מ</span></div></div><div class="music"><button data-a="media:prev">הקודם</button><button data-a="media:play">נגן / עצור</button><button data-a="media:next">הבא</button></div><div class="ctl" id="ctl"></div>`; document.body.append(d); }
   N.runScreen(true); N.bars(false); clearInterval(timer); timer = setInterval(tickLive, 500); tickLive();
 }
 function tickLive() {
   const o = J(N.live()), el = $('.live'); if (!el) return clearInterval(timer);
-  if (!o.on) { const e = N.startError(); if (++startTries < 8 && !el.dataset.on && !e) return; clearInterval(timer); el.remove(); N.runScreen(false); N.bars(true); const id = syncRuns(); render(); if (id) ACT.run(id); else if (e) openSheet(`<h1>הריצה לא נשמרה</h1><p style="margin:10px 0 20px">${esc(e)}</p><button class="btn dark" data-a="close">סגירה</button>`); return; }
+  if (!o.on) { const e = N.startError(); if (++startTries < 8 && !el.dataset.on && !e) return; clearInterval(timer); if (lm) { lm.remove(); lm = lg = null; } lp = []; el.remove(); N.runScreen(false); N.bars(true); const id = syncRuns(); render(); if (id) ACT.run(id); else if (e) openSheet(`<h1>הריצה לא נשמרה</h1><p style="margin:10px 0 20px">${esc(e)}</p><button class="btn dark" data-a="close">סגירה</button>`); return; }
   el.dataset.on = 1; el.className = 'live ' + (o.paused ? 'paused' : o.type);
+  if (el.dataset.map) drawLive();
   const set = (i, t) => { const x = $(i); if (x.innerHTML !== String(t)) x.innerHTML = t; };
   set('#ph', o.paused ? 'השהיה' : KD[o.kind] && o.type === 'run' ? KD[o.kind] : PH[o.type]); set('#rp', o.type === 'run' && o.reps > 1 ? `${o.rep} מתוך ${o.reps}` : o.ext ? 'מחכים לדופק' : `${mmss(o.total)} בסך הכול`);
   set('#ck', mmss(o.left)); set('#sy', o.say || '');
@@ -174,12 +175,12 @@ ACT.run = id => {
   const pts = (full.samples || []).filter(s => s[1] != null), hrs = (full.samples || []).filter(s => s[3] > 0);
   view.innerHTML = `<div class="head"><b>${dateHe(r.start)}</b><button data-a="back">חזרה</button></div><h1>${esc(r.meta.title || 'ריצה')}</h1>
   ${r.effort ? (r.result ? `<div class="note" style="background:${{ up: '#CFE8DC', ok: '#DCE8F5' }[r.result.tone] || '#FFE9B8'}"><b>${r.result.title}</b><br>${r.result.text}</div>` : '') : fbForm(r)}
-  ${pts.length > 5 ? '<div class="map" id="map"></div>' : '<p class="mute" style="margin:14px 0">לא נקלט מיקום בריצה הזאת.</p>'}
+  ${pts.length > 5 ? mapBlock(full, pts) : '<p class="mute" style="margin:14px 0">לא נקלט מיקום בריצה הזאת.</p>'}
   <div class="grid">${[[km(r.dist), 'ק״מ'], [mmss(r.total), 'זמן'], [Math.round(r.runSec / 60), 'דקות ריצה'], [pace(r.runSec, r.runDist), 'קצב בריצה'], [r.runHr || '–', 'דופק בריצה'], [r.hrMax || '–', 'דופק שיא'], [r.recovery || '–', 'ירידת דופק בדקה'], [r.kcal, 'קלוריות, הערכה']].map(([a, b]) => `<div><div class="num">${a}</div><span>${b}</span></div>`).join('')}</div>
   ${hrs.length > 10 ? `<h2>דופק</h2>${hrChart(full.samples)}` : ''}
   ${full.kms && full.kms.length ? `<h2>קילומטרים</h2><div class="rows">${full.kms.map((t, i) => `<div><span>ק״מ ${i + 1}</span><span class="num">${mmss(t)}</span></div>`).join('')}</div>` : ''}
   <button class="btn line sm" style="margin-top:28px" data-a="delAsk:${id}">למחוק את הריצה</button>`;
-  view.scrollTop = 0; if (pts.length > 5) drawMap(pts);
+  view.scrollTop = 0; if (pts.length > 5) drawMap(pts, full);
 };
 const fb = {};
 const fbForm = r => { fb.e = fb.p = null; return `<div style="background:var(--card);border-radius:14px;padding:18px 16px;margin:18px 0"><b>איך היה?</b><div class="pick c4" data-g="e">${['קל', 'טוב', 'קשה', 'קשה מדי'].map((t, i) => `<button data-a="fb:e:${i + 1}">${t}</button>`).join('')}</div><b>כאב?</b><div class="pick c3" data-g="p">${['אין', 'קל', 'משמעותי'].map((t, i) => `<button data-a="fb:p:${i}">${t}</button>`).join('')}</div><button class="btn dark sm" data-a="sendFb:${r.id}">לעדכן את התוכנית</button></div>`; };
@@ -188,10 +189,42 @@ ACT.sendFb = id => { if (fb.e == null || fb.p == null) { N.vibrate(60); return o
 ACT.back = () => { tab = 'log'; render(); };
 ACT.delAsk = id => openSheet(`<h1>למחוק?</h1><p style="margin:10px 0 20px">הריצה תימחק מהיומן ואי אפשר לשחזר אותה.</p><button class="btn" data-a="del:${id}">למחוק</button><button class="btn line" data-a="close">ביטול</button>`);
 ACT.del = id => { N.deleteRun(id); S.runs = S.runs.filter(r => r.id !== id); save(); closeSheet(); ACT.back(); };
-function drawMap(p) {
-  map = L.map('map', { zoomControl: false }); L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© OpenStreetMap' }).addTo(map);
-  const all = p.map(s => [s[1], s[2]]); map.fitBounds(L.latLngBounds(all), { padding: [22, 22], maxZoom: 17 }); L.polyline(all, { color: '#fff', weight: 9 }).addTo(map);
-  let cur = [all[0]]; for (let i = 1; i < p.length; i++) { cur.push(all[i]); if (i === p.length - 1 || p[i + 1][5] !== p[i][5]) { L.polyline(cur, { color: p[i][5] ? '#C93A22' : '#1F5FA8', weight: 5 }).addTo(map); cur = [all[i]]; } }
+const TILES = () => L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© OpenStreetMap' });
+const routeText = q => q.kind === 'laps' ? [`${q.laps === 1 ? 'סיבוב מלא אחד' : q.laps + ' סיבובים מלאים'}`, `${q.lapLen} מטר לסיבוב${q.extra > 60 ? `, ועוד ${q.extra} מטר אחרי האחרון` : ''}`] : q.kind === 'back' ? ['הלוך ושוב', `הסתובבת אחרי ${km(q.out)} ק״מ, בדקה ${mmss(q.turnT)}`] : q.kind === 'loop' ? ['סיבוב אחד', 'חזרת לנקודת ההתחלה'] : ['מנקודה לנקודה', 'התחלה וסיום במקומות שונים'];
+function mapBlock(full, pts) {
+  const q = Route.analyze(pts), [a, b] = routeText(q);
+  return `<h2>המסלול שעשית</h2><p><b>${a}</b><br><span class="mute">${b}</span></p>
+  <div id="mapwrap"><div class="map" id="map"></div><div class="scrub"><div class="now"><span id="stime"></span><span id="sinfo"></span></div><input type="range" id="scrub" min="0" max="${pts.length - 1}" value="${pts.length - 1}" aria-label="איפה הייתי בכל רגע"><div class="now small mute"><span>גרור כדי לראות איפה היית</span><button class="link" data-a="mapbig" id="mapbig">מסך מלא</button></div></div></div>
+  ${q.splits && q.splits.length > 1 ? `<h2>זמני סיבוב</h2><div class="rows" style="margin-bottom:20px">${q.splits.map((t, i) => `<div><span>סיבוב ${i + 1}</span><span class="num">${mmss(t)}</span></div>`).join('')}</div>` : ''}`;
+}
+const pin = (ll, t, c) => L.marker(ll, { icon: L.divIcon({ className: '', html: `<span class="pin" style="background:${c}">${t}</span>`, iconSize: [0, 0] }), interactive: false });
+function trace(m, p, arrows) {
+  const all = p.map(s => [s[1], s[2]]), g = L.featureGroup().addTo(m); if (!all.length) return g;
+  L.polyline(all, { color: '#fff', weight: 9 }).addTo(g);
+  let cur = [all[0]]; for (let i = 1; i < p.length; i++) { cur.push(all[i]); if (i === p.length - 1 || p[i + 1][5] !== p[i][5]) { L.polyline(cur, { color: p[i][5] ? '#C93A22' : '#1F5FA8', weight: 5 }).addTo(g); cur = [all[i]]; } }
+  if (arrows) { const tot = p[p.length - 1][4] - p[0][4], gap = Math.max(120, tot / 14); let nx = p[0][4] + gap / 2;
+    for (let i = 3; i < p.length - 3; i++) if (p[i][4] >= nx) { nx += gap; const a = all[i - 3], b = all[i + 3], ang = Math.atan2((b[1] - a[1]) * Math.cos(a[0] * Math.PI / 180), b[0] - a[0]) * 180 / Math.PI; L.marker(all[i], { icon: L.divIcon({ className: '', html: `<svg width="18" height="18" viewBox="-9 -9 18 18" style="transform:rotate(${ang.toFixed(0)}deg)"><path d="M0-7L6 6L0 3L-6 6Z" fill="#15202B" stroke="#fff" stroke-width="1.5"/></svg>`, iconSize: [18, 18], iconAnchor: [9, 9] }), interactive: false }).addTo(g); } }
+  return g;
+}
+function drawMap(p, full) {
+  map = L.map('map', { zoomControl: false }); TILES().addTo(map); const g = trace(map, p, true), q = Route.analyze(p), F = p[0], E = p[p.length - 1], same = map.distance([F[1], F[2]], [E[1], E[2]]) < 35;
+  const fit = () => map.fitBounds(g.getBounds(), { padding: [34, 34], maxZoom: 18 }); fit(); map.fitRoute = fit;
+  if (same) pin([F[1], F[2]], 'התחלה וסיום', '#22705A').addTo(map); else { pin([F[1], F[2]], 'התחלה', '#22705A').addTo(map); pin([E[1], E[2]], 'סיום', '#15202B').addTo(map); }
+  if (q.kind === 'back') { const t = p.find(s => s[0] >= q.turnT); t && pin([t[1], t[2]], 'כאן הסתובבת', '#7A5A00').addTo(map); }
+  const dot = L.circleMarker([E[1], E[2]], { radius: 9, color: '#15202B', weight: 3, fillColor: '#FFD34D', fillOpacity: 1 }).addTo(map), sc = $('#scrub');
+  const move = () => { const s = p[+sc.value]; dot.setLatLng([s[1], s[2]]); $('#stime').textContent = 'דקה ' + mmss(s[0]); $('#sinfo').textContent = `${km(s[4])} ק״מ${s[3] ? ' · דופק ' + s[3] : ''} · ${s[5] ? 'ריצה' : 'הליכה'}`; if (!map.getBounds().contains(dot.getLatLng())) map.panTo(dot.getLatLng()); };
+  sc.addEventListener('input', move); move();
+}
+ACT.mapbig = () => { const w = $('#mapwrap'), on = w.classList.toggle('big'); $('#mapbig').textContent = on ? 'סגירה' : 'מסך מלא'; map.invalidateSize(); map.fitRoute(); };
+
+/* מפה חיה בזמן הריצה */
+let lm = null, lp = [], lg = null, lt = 0;
+ACT.lmap = () => { const el = $('.live'), on = !el.dataset.map; if (on) el.dataset.map = 1; else delete el.dataset.map; $('#lmbtn').textContent = on ? 'שעון' : 'מפה'; if (on && !lm) { lm = L.map('lmap', { zoomControl: false }); lm.setView([32.08, 34.82], 16); TILES().addTo(lm); } if (on) { lm.invalidateSize(); lt = 0; drawLive(); } };
+function drawLive() {
+  if (!lm || Date.now() - lt < 3000) return; lt = Date.now();
+  const add = J(N.path(lp.length)); if (Array.isArray(add)) lp.push(...add); const p = lp.filter(s => s[1] != null); if (!p.length) { $('#lapn').textContent = 'מחכה למיקום'; return; }
+  if (lg) lm.removeLayer(lg); lg = trace(lm, p, false); const F = p[0], E = p[p.length - 1]; pin([F[1], F[2]], 'התחלה', '#22705A').addTo(lg); L.circleMarker([E[1], E[2]], { radius: 9, color: '#15202B', weight: 3, fillColor: '#FFD34D', fillOpacity: 1 }).addTo(lg); lm.setView([E[1], E[2]]);
+  const q = Route.analyze(p); $('#lapn').textContent = q.kind === 'laps' ? routeText(q)[0] : '';
 }
 function hrChart(sm) {
   const s = sm.filter(x => x[3] > 0), T = sm[sm.length - 1][0], lo = Math.min(...s.map(x => x[3])) - 5, hi = Math.max(...s.map(x => x[3])) + 5, X = t => 34 + t / T * 292, Y = h => 128 - (h - lo) / (hi - lo) * 116;
@@ -210,7 +243,7 @@ function onboard() {
   ACT.ab = (l, b) => { ob.a = +l; $('#ab').querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); };
   ACT.obDone = () => { const a = +$('#oa').value, w = +$('#ow').value; if (a >= 14 && a <= 90) S.profile.age = a; if (w >= 35 && w <= 200) { S.profile.weight = w; S.weightManual = true; } S.level = ob.a || 0; S.onboarded = true; save(); render(); };
 }
-window.goBack = () => { if (!sheet.hidden) { closeSheet(); return true; } if ($('.live')) return false; if (openRun) { ACT.back(); return true; } if (tab !== 'today') { ACT.go('today'); return true; } return false; };
+window.goBack = () => { if (!sheet.hidden) { closeSheet(); return true; } if ($('.live')) return false; if ($('#mapwrap.big')) { ACT.mapbig(); return true; } if (openRun) { ACT.back(); return true; } if (tab !== 'today') { ACT.go('today'); return true; } return false; };
 window.onResumeApp = () => { if ((tab === 'settings' || $('#pre')) && J(N.hr()).status === 'noperm' && J(N.perms()).ble) N.hrStart(); if (J(N.live()).on) { if (!$('.live')) live(); } else if (S.onboarded && S.health) N.healthRead(); };
 N.bars(true); N.voice(S.profile.phoneVoice, S.profile.verbosity);
 if (J(N.live()).on) { render(); live(); } else { const id = syncRuns(); S.onboarded ? render() : onboard(); if (id && S.onboarded) ACT.run(id); if (S.health) N.healthRead(); }

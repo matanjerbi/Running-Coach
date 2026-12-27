@@ -4,7 +4,7 @@ missed = 0
 def adb(*a, **k): return sp.run(["adb", *a], capture_output=True, **k).stdout
 def shot(n):
     open(f"shots/{n}.png", "wb").write(adb("exec-out", "screencap", "-p"))
-    print("SCREEN", n, "|", " / ".join(s.strip() for s, _ in nodes() if s.strip())[:700], flush=True)
+    print("SCREEN", n, "|", " / ".join(s.strip() for s, _ in nodes() if s.strip())[-520:], flush=True)
 def nodes():
     adb("shell", "uiautomator", "dump", "/sdcard/u.xml"); x = adb("exec-out", "cat", "/sdcard/u.xml").decode("utf-8", "ignore")
     try: return [(n.get("text") or n.get("content-desc") or "", list(map(int, re.findall(r"\d+", n.get("bounds"))))) for n in E.fromstring(x[x.index("<"):]).iter("node")]
@@ -23,7 +23,7 @@ adb("shell", "settings", "put", "global", "hide_error_dialogs", "1"); time.sleep
 adb("shell", "am", "start", "-n", PKG + "/.MainActivity"); time.sleep(15); shot("1-open")
 tap("פחות משתי"); tap("לתוכנית שלי"); shot("2-today"); tap("יוצאים לרוץ"); time.sleep(2); shot("3-pre"); tap("להתחיל בלי")
 for i in range(14): adb("emu", "geo", "fix", str(34.8338 + i * .00004), "32.0840"); time.sleep(1.5)
-shot("4-live"); tap("לשלב הבא"); time.sleep(3); shot("5-run")
+shot("4-live"); tap("מפה"); time.sleep(4); shot("4b-map"); tap("שעון"); tap("לשלב הבא"); time.sleep(3); shot("5-run")
 adb("shell", "input", "keyevent", "26")
 for i in range(40): adb("emu", "geo", "fix", str(34.8344 + i * .00004), "32.0840"); time.sleep(1.5)
 adb("shell", "input", "keyevent", "26"); time.sleep(3); shot("6-after-screen-off")

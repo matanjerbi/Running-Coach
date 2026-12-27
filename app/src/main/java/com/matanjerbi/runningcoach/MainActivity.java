@@ -118,6 +118,7 @@ public class MainActivity extends ComponentActivity {
             try { startForegroundService(new Intent(MainActivity.this, RunService.class)); return ""; } catch (Exception e) { return String.valueOf(e.getMessage()); }
         }
         @JavascriptInterface public String live() { RunService r = RunService.live; return r == null ? "{\"on\":false}" : r.liveJson(); }
+        @JavascriptInterface public String path(int from) { RunService r = RunService.live; return r == null ? "[]" : r.pathJson(from); }
         @JavascriptInterface public String startError() { return RunService.lastError; }
         @JavascriptInterface public void action(String a) { RunService r = RunService.live; if (r != null) r.action(a); }
 

@@ -164,6 +164,13 @@ public class RunService extends Service implements LocationListener {
         return o.toString();
     }
 
+    /** נקודות המסלול מהדגימה from והלאה, למפה החיה */
+    synchronized String pathJson(int from) {
+        JSONArray a = new JSONArray();
+        for (int i = Math.max(0, from); i < samples.length(); i++) a.put(samples.optJSONArray(i));
+        return a.toString();
+    }
+
     void action(String a) {
         h.post(() -> { synchronized (this) {
             if (closed) return;
