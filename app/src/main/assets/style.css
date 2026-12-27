@@ -1,8 +1,8 @@
 :root{--ink:#15202B;--mute:#566573;--bg:#EDF1F2;--card:#fff;--line:#D3DBDE;--run:#C93A22;--walk:#1F5FA8;--cool:#22705A;--top:0px;--bot:0px}
 *{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
 html,body{height:100%;background:var(--bg);color:var(--ink);font:400 17px/1.5 Assistant,sans-serif;overscroll-behavior:none}
-body{display:flex;flex-direction:column;user-select:none}
-main{flex:1;overflow-y:auto;padding:calc(var(--top) + 18px) 20px 28px}
+body{padding-top:var(--top);display:flex;flex-direction:column;user-select:none}
+main{flex:1;overflow-y:auto;padding:18px 20px 28px}
 button,input,select{font:inherit;color:inherit}
 button{border:0;background:none;padding:0;cursor:pointer;text-align:inherit}
 button:focus-visible{outline:3px solid var(--walk);outline-offset:2px}

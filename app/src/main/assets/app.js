@@ -96,9 +96,10 @@ const HRS = { on: 'קולט', scan: 'מחפש שידור דופק', connecting: 
 function drawHr() {
   const h = J(N.hr()), box = $('#hrbox'); if (!box) return;
   const html = `<div><span class="state"><i class="dot ${h.status === 'on' ? 'ok' : ''}"></i><span><b>${esc(h.name || 'חיישן דופק')}</b><span class="small mute">${HRS[h.status] || ''}</span></span></span><span class="num">${h.bpm || '–'}</span></div>
-  ${h.status !== 'on' ? h.found.map(f => `<button data-a="hrpick:${f.addr.replace(/:/g, '_')}"><span>${esc(f.name)}</span><span class="link">לחבר</span></button>`).join('') + `<div class="small mute">בצמיד: לחיצה על הכפתור, תפריט הדופק, שידור דופק.</div>` : `<button data-a="hrforget"><span class="link">להחליף חיישן</span></button>`}`;
+  ${h.status === 'noperm' ? '<button data-a="bleperm"><span class="link">לאשר גישה ל-Bluetooth</span></button>' : h.status !== 'on' ? h.found.map(f => `<button data-a="hrpick:${f.addr.replace(/:/g, '_')}"><span>${esc(f.name)}</span><span class="link">לחבר</span></button>`).join('') + `<div class="small mute">בצמיד: לחיצה על הכפתור, תפריט הדופק, שידור דופק.</div>` : `<button data-a="hrforget"><span class="link">להחליף חיישן</span></button>`}`;
   if (box.dataset.h !== html) { box.innerHTML = html; box.dataset.h = html; }
 }
+ACT.bleperm = () => { window.onPerms = () => { if (J(N.perms()).ble) { N.hrStart(); return; } openSheet(`<h1>חסר אישור</h1><p style="margin:10px 0 20px">כדי לקרוא את הצמיד: הרשאות, מכשירים בקרבת מקום, אישור.</p><button class="btn dark" data-a="appset">להגדרות</button><button class="btn line" data-a="close">סגירה</button>`); }; N.requestPerms(); };
 ACT.hrpick = a => N.hrChoose(a.replace(/_/g, ':')); ACT.hrforget = () => N.hrForget();
 ACT.go = t => { if (tab === 'settings' && t !== 'settings') N.hrStop(); tab = t; render(); };
 ACT.verb = k => { S.profile.verbosity = +k; save(); N.voice(S.profile.phoneVoice, +k); keep(); };
@@ -126,7 +127,7 @@ function pre() {
 }
 function drawPre() {
   const el = $('#pre'); if (!el) return clearInterval(preT); const h = J(N.hr()), p = J(N.perms()), on = h.status === 'on' && h.bpm;
-  const others = !on && h.found ? h.found.map(f => `<button data-a="hrpick:${f.addr.replace(/:/g, '_')}"><span>${esc(f.name)}</span><span class="link">לחבר</span></button>`).join('') : '';
+  const others = h.status === 'noperm' ? '<button data-a="bleperm"><span class="link">לאשר גישה ל-Bluetooth</span></button>' : !on && h.found ? h.found.map(f => `<button data-a="hrpick:${f.addr.replace(/:/g, '_')}"><span>${esc(f.name)}</span><span class="link">לחבר</span></button>`).join('') : '';
   const html = `<h1>מוכנים?</h1><div class="rows" style="margin:18px 0"><div><span class="state"><i class="dot ${on ? 'ok' : ''}"></i><span><b>דופק</b><span class="small mute">${on ? esc(h.name) : HRS[h.status] || ''}</span></span></span><span class="num">${on ? h.bpm : ''}</span></div>${others}
   <div><span class="state"><i class="dot ${p.gps ? 'ok' : 'bad'}"></i><span><b>מיקום</b><span class="small mute">${p.gps ? 'דלוק' : 'כבוי בטלפון'}</span></span></span>${p.gps ? '' : '<button class="link" data-a="gps">להדליק</button>'}</div>
   <div><span><b>מוזיקה</b><span class="small mute">נחלשת כשהמאמן מדבר</span></span><button class="link" data-a="music">לפתוח</button></div></div>
@@ -210,6 +211,6 @@ function onboard() {
   ACT.obDone = () => { const a = +$('#oa').value, w = +$('#ow').value; if (a >= 14 && a <= 90) S.profile.age = a; if (w >= 35 && w <= 200) { S.profile.weight = w; S.weightManual = true; } S.level = ob.a || 0; S.onboarded = true; save(); render(); };
 }
 window.goBack = () => { if (!sheet.hidden) { closeSheet(); return true; } if ($('.live')) return false; if (openRun) { ACT.back(); return true; } if (tab !== 'today') { ACT.go('today'); return true; } return false; };
-window.onResumeApp = () => { if (J(N.live()).on) { if (!$('.live')) live(); } else if (S.onboarded && S.health) N.healthRead(); };
+window.onResumeApp = () => { if ((tab === 'settings' || $('#pre')) && J(N.hr()).status === 'noperm' && J(N.perms()).ble) N.hrStart(); if (J(N.live()).on) { if (!$('.live')) live(); } else if (S.onboarded && S.health) N.healthRead(); };
 N.bars(true); N.voice(S.profile.phoneVoice, S.profile.verbosity);
 if (J(N.live()).on) { render(); live(); } else { const id = syncRuns(); S.onboarded ? render() : onboard(); if (id && S.onboarded) ACT.run(id); if (S.health) N.healthRead(); }
