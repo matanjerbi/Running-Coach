@@ -1,0 +1,6 @@
+phonikud==0.4.1
+piper-onnx
+soundfile
+numpy
+faster-whisper
+huggingface_hub
