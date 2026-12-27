@@ -43,9 +43,13 @@ def main():
     from faster_whisper import WhisperModel
     asr = WhisperModel("ivrit-ai/whisper-large-v3-turbo-ct2", device="cpu", compute_type="int8")
 
+    def words(n):
+        if n >= 200: return "מאתים" + (words(n - 200) if n > 200 else "")
+        if n >= 100: return "מאה" + (words(n - 100) if n > 100 else "")
+        return re.sub(r"[^א-ת]", "", num(n, FEM)) if n else ""
     def norm(t):
         t = re.sub(r"[\u0591-\u05c7]", "", t)
-        t = re.sub(r"\d+", lambda m: norm(num(int(m[0]), FEM)) if int(m[0]) < 100 else m[0], t)
+        t = re.sub(r"\d+", lambda m: words(int(m[0])), t)
         return re.sub(r"[^א-ת0-9]", "", t).replace("וו", "ו").replace("יי", "י").replace("ו", "").replace("י", "")
     def cer(a, b):
         d = list(range(len(b) + 1))
