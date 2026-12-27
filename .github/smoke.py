@@ -27,7 +27,7 @@ shot("4-live"); tap("מפה"); time.sleep(4); shot("4b-map"); tap("שעון"); t
 adb("shell", "input", "keyevent", "26")
 for i in range(40): adb("emu", "geo", "fix", str(34.8344 + i * .00004), "32.0840"); time.sleep(1.5)
 adb("shell", "input", "keyevent", "26"); time.sleep(3); shot("6-after-screen-off")
-print("SERVICE", b"RunService" in adb("shell", "dumpsys", "activity", "services", PKG)); tap("כואב לי"); tap("לסיים עכשיו"); time.sleep(4); shot("7-summary")
+print("SERVICE", b"RunService" in adb("shell", "dumpsys", "activity", "services", PKG)); tap("כואב לי"); tap("לסיים עכשיו"); time.sleep(4); shot("7-summary"); tap("תמונה לסטטוס"); time.sleep(6); shot("8-share"); tap("לשמור בגלריה"); time.sleep(2); shot("9-saved"); print("SAVED", adb("shell", "ls -la /sdcard/Pictures/*/").decode("utf-8", "ignore")[-200:]); tap("לשתף"); time.sleep(4); shot("10-chooser")
 log = adb("logcat", "-d").decode("utf-8", "ignore"); open("shots/log.txt", "w").write(log)
 print("\n".join(l[:260] for l in log.splitlines() if ("RunService" in l or "MediaPlayer" in l or "chromium" in l or "HealthConnect" in l) and (" E " in l or " W " in l))[:3000])
 print(adb("shell", "dumpsys", "audio").decode("utf-8", "ignore").count(PKG), "audio refs")

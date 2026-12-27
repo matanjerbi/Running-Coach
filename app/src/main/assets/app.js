@@ -175,6 +175,7 @@ ACT.run = id => {
   const pts = (full.samples || []).filter(s => s[1] != null), hrs = (full.samples || []).filter(s => s[3] > 0);
   view.innerHTML = `<div class="head"><b>${dateHe(r.start)}</b><button data-a="back">חזרה</button></div><h1>${esc(r.meta.title || 'ריצה')}</h1>
   ${r.effort ? (r.result ? `<div class="note" style="background:${{ up: '#CFE8DC', ok: '#DCE8F5' }[r.result.tone] || '#FFE9B8'}"><b>${r.result.title}</b><br>${r.result.text}</div>` : '') : fbForm(r)}
+  <button class="btn ${r.effort ? '' : 'line'}" style="margin-top:16px" data-a="share:${id}">תמונה לסטטוס</button>
   ${pts.length > 5 ? mapBlock(full, pts) : '<p class="mute" style="margin:14px 0">לא נקלט מיקום בריצה הזאת.</p>'}
   <div class="grid">${[[km(r.dist), 'ק״מ'], [mmss(r.total), 'זמן'], [Math.round(r.runSec / 60), 'דקות ריצה'], [pace(r.runSec, r.runDist), 'קצב בריצה'], [r.runHr || '–', 'דופק בריצה'], [r.hrMax || '–', 'דופק שיא'], [r.recovery || '–', 'ירידת דופק בדקה'], [r.kcal, 'קלוריות, הערכה']].map(([a, b]) => `<div><div class="num">${a}</div><span>${b}</span></div>`).join('')}</div>
   ${hrs.length > 10 ? `<h2>דופק</h2>${hrChart(full.samples)}` : ''}
@@ -243,7 +244,7 @@ function onboard() {
   ACT.ab = (l, b) => { ob.a = +l; $('#ab').querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); };
   ACT.obDone = () => { const a = +$('#oa').value, w = +$('#ow').value; if (a >= 14 && a <= 90) S.profile.age = a; if (w >= 35 && w <= 200) { S.profile.weight = w; S.weightManual = true; } S.level = ob.a || 0; S.onboarded = true; save(); render(); };
 }
-window.goBack = () => { if (!sheet.hidden) { closeSheet(); return true; } if ($('.live')) return false; if ($('#mapwrap.big')) { ACT.mapbig(); return true; } if (openRun) { ACT.back(); return true; } if (tab !== 'today') { ACT.go('today'); return true; } return false; };
+window.goBack = () => { if (!sheet.hidden) { closeSheet(); return true; } if ($('.live')) return false; if ($('#share')) { ACT.shclose(); return true; } if ($('#mapwrap.big')) { ACT.mapbig(); return true; } if (openRun) { ACT.back(); return true; } if (tab !== 'today') { ACT.go('today'); return true; } return false; };
 window.onResumeApp = () => { if ((tab === 'settings' || $('#pre')) && J(N.hr()).status === 'noperm' && J(N.perms()).ble) N.hrStart(); if (J(N.live()).on) { if (!$('.live')) live(); } else if (S.onboarded && S.health) N.healthRead(); };
 N.bars(true); N.voice(S.profile.phoneVoice, S.profile.verbosity);
-if (J(N.live()).on) { render(); live(); } else { const id = syncRuns(); S.onboarded ? render() : onboard(); if (id && S.onboarded) ACT.run(id); if (S.health) N.healthRead(); }
+if (J(N.live()).on) { render(); live(); } else { const id = syncRuns(); S.onboarded ? render() : onboard(); if (id && S.onboarded) setTimeout(() => ACT.run(id)); if (S.health) N.healthRead(); }

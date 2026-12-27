@@ -25,12 +25,15 @@ public class MainActivity extends ComponentActivity {
     private WebView web;
     private ActivityResultLauncher<String[]> askPerms;
     private ActivityResultLauncher<Set<String>> askHealth;
+    private ActivityResultLauncher<String> pickImage;
+    private ValueCallback<Uri[]> fileCb;
 
     @SuppressLint({"SetJavaScriptEnabled"})
     @Override protected void onCreate(Bundle b) {
         super.onCreate(b);
         askPerms = registerForActivityResult(new ActivityResultContracts.RequestMultiplePermissions(), r -> js("window.onPerms&&onPerms()"));
         askHealth = registerForActivityResult(PermissionController.createRequestPermissionResultContract(), r -> js("window.onHealthPerm&&onHealthPerm(" + !r.isEmpty() + ")"));
+        pickImage = registerForActivityResult(new ActivityResultContracts.GetContent(), u -> { if (fileCb != null) { fileCb.onReceiveValue(u == null ? null : new Uri[]{u}); fileCb = null; } });
         setVolumeControlStream(AudioManager.STREAM_MUSIC);
         web = new WebView(this);
         web.setBackgroundColor(0xFFEDF1F2);
@@ -43,6 +46,14 @@ public class MainActivity extends ComponentActivity {
             @Override public boolean shouldOverrideUrlLoading(WebView v, WebResourceRequest r) {
                 if ("appassets.androidplatform.net".equals(r.getUrl().getHost())) return false;
                 try { startActivity(new Intent(Intent.ACTION_VIEW, r.getUrl())); } catch (Exception ignored) {}
+                return true;
+            }
+        });
+        web.setWebChromeClient(new WebChromeClient() {
+            @Override public boolean onShowFileChooser(WebView v, ValueCallback<Uri[]> cb, FileChooserParams p) {
+                if (fileCb != null) fileCb.onReceiveValue(null);
+                fileCb = cb;
+                try { pickImage.launch("image/*"); } catch (Exception e) { fileCb = null; return false; }
                 return true;
             }
         });
@@ -142,6 +153,27 @@ public class MainActivity extends ComponentActivity {
                 if (i != null) { startActivity(i); return; }
             }
             try { startActivity(Intent.makeMainSelectorActivity(Intent.ACTION_MAIN, Intent.CATEGORY_APP_MUSIC).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)); } catch (Exception ignored) {}
+        }
+        /** תמונת הסיכום: שיתוף (וואטסאפ, אינסטגרם וכו') או שמירה לגלריה */
+        @JavascriptInterface public void image(String b64, String how) {
+            try {
+                byte[] d = android.util.Base64.decode(b64, android.util.Base64.DEFAULT);
+                if (how.equals("save") && Build.VERSION.SDK_INT >= 29) {
+                    ContentValues v = new ContentValues();
+                    v.put(android.provider.MediaStore.Images.Media.DISPLAY_NAME, "run-" + System.currentTimeMillis() + ".jpg");
+                    v.put(android.provider.MediaStore.Images.Media.MIME_TYPE, "image/jpeg");
+                    v.put(android.provider.MediaStore.Images.Media.RELATIVE_PATH, "Pictures/מאמן ריצה");
+                    Uri u = getContentResolver().insert(android.provider.MediaStore.Images.Media.EXTERNAL_CONTENT_URI, v);
+                    try (java.io.OutputStream o = getContentResolver().openOutputStream(u)) { o.write(d); }
+                    return;
+                }
+                File dir = new File(getCacheDir(), "share"); dir.mkdirs(); File f = new File(dir, "run.jpg");
+                java.nio.file.Files.write(f.toPath(), d);
+                Uri u = androidx.core.content.FileProvider.getUriForFile(MainActivity.this, getPackageName() + ".files", f);
+                Intent i = new Intent(Intent.ACTION_SEND).setType("image/jpeg").putExtra(Intent.EXTRA_STREAM, u).addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
+                i.setClipData(ClipData.newRawUri("", u));
+                startActivity(Intent.createChooser(i, "לשתף את הריצה"));
+            } catch (Exception e) { js("(document.querySelector('#shmsg')||{}).textContent='השמירה נכשלה'"); }
         }
         @JavascriptInterface public void runScreen(boolean on) {
             runOnUiThread(() -> {
