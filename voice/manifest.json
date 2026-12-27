@@ -1,0 +1,1465 @@
+{
+"test": {
+"sig": "3e7de242367e",
+"text": "שָׁלוֹם מַתָּן. אֲנִי הַמְּאַמֵּן שֶׁלְּךָ. כָּכָה אֲנִי נִשְׁמָע בִּזְמַן הָרִיצָה.",
+"ipa": "ʃalˈom matˈan. ʔanˈi hameʔamˈen ʃelχˈa. kˈaχa ʔanˈi niʃmˈa bizmˈan haʁitsˈa.",
+"heard": "שלום מתן, אני המאמן שלך, ככה אני נשמע בזמן הריצה.",
+"err": 0.0
+},
+"warm.start": {
+"sig": "9a29b2c0136e",
+"text": "בּוֹא נַתְחִיל. חָמֵשׁ דַּקּוֹת הֲלִיכָה מְהִירָה, לְחִימּוּם.",
+"ipa": "bˈo natχˈil. χamˈeʃ dakˈot haliχˈa mehiʁˈa, leχimˈum.",
+"heard": "בואו נתחיל.  חמש דקות הליכה מהירה לחימום.",
+"err": 0.0
+},
+"soon.run": {
+"sig": "f3ce1d6c55f0",
+"text": "עוֹד עֶשֶׂר שְׁנִיּוֹת מַתְחִילִים לָרוּץ.",
+"ipa": "ʔˈod ʔˈeseʁ ʃnijˈot matχilˈim laʁˈuts.",
+"heard": "עוד עשר שניות מתחילים לרוץ.",
+"err": 0.0
+},
+"soon.walk": {
+"sig": "87444c26e523",
+"text": "עוֹד עֶשֶׂר שְׁנִיּוֹת עוֹבְרִים לַהֲלִיכָה.",
+"ipa": "ʔˈod ʔˈeseʁ ʃnijˈot ʔovʁˈim lahaliχˈa.",
+"heard": "עוד עשר שניות עוברים להליכה.",
+"err": 0.0
+},
+"soon.end": {
+"sig": "8417786705d3",
+"text": "עוֹד עֶשֶׂר שְׁנִיּוֹת וְסִיַּמְנוּ.",
+"ipa": "ʔˈod ʔˈeseʁ ʃnijˈot vesijˈamnu.",
+"heard": "עוד עשר שניות וסיימנו.",
+"err": 0.0
+},
+"run.go": {
+"sig": "7eae89c62916",
+"text": "רָצִים. לְאַט וּבְנוֹחוּת.",
+"ipa": "ʁatsˈim. leʔˈat uvnoχˈut.",
+"heard": "רצים, לאט ובנוחות.",
+"err": 0.0
+},
+"run.go2": {
+"sig": "c432dd8ac50d",
+"text": "מַתְחִילִים לָרוּץ. צְעָדִים קַלִּים.",
+"ipa": "matχilˈim laʁˈuts. tseʔadˈim kalˈim.",
+"heard": "מתחילים לרוץ צעדים קלים.",
+"err": 0.0
+},
+"run.last": {
+"sig": "c1f41ed3c79f",
+"text": "הַסִּיבּוּב הָאַחֲרוֹן. רָצִים.",
+"ipa": "hasibˈuv haʔaχaʁˈon. ʁatsˈim.",
+"heard": "הסיבוב האחרון,  רצים.",
+"err": 0.0
+},
+"fast.go": {
+"sig": "4c83620a7e74",
+"text": "עַכְשָׁיו מַהֵר, אֲבָל בִּשְׁלִיטָה.",
+"ipa": "ʔaχʃˈav mahˈeʁ, ʔavˈal biʃlitˈa.",
+"heard": "עכשיו מהר אבל בשליטה.",
+"err": 0.0
+},
+"hill.go": {
+"sig": "c50774f2c023",
+"text": "עוֹלִים. צְעָדִים קְצָרִים וַחֲזָקִים.",
+"ipa": "ʔolˈim. tseʔadˈim ktsaʁˈim vaχazakˈim.",
+"heard": "עולים, צעדים קצרים וחזקים",
+"err": 0.0
+},
+"tempo.go": {
+"sig": "752436a862e2",
+"text": "מַגְבִּירִים לְקֶצֶב מְאַתְגֵּר, שֶׁאֶפְשָׁר לְהַחְזִיק.",
+"ipa": "maɡbiʁˈim lekˈetsev meʔatɡˈeʁ, ʃeʔefʃˈaʁ lehaχzˈik.",
+"heard": "מגבירים לקצב מאתגר שאפשר להחזיק.",
+"err": 0.0
+},
+"easy.go": {
+"sig": "2d7c160d1292",
+"text": "חוֹזְרִים לְקֶצֶב קַל.",
+"ipa": "χozʁˈim lekˈetsev kˈal.",
+"heard": "חוזרים לקצב קל.",
+"err": 0.0
+},
+"walk.go": {
+"sig": "8df5ef8d9f17",
+"text": "עוֹבְרִים לַהֲלִיכָה. תֵּן לַדּוֹפֶק לָרֶדֶת.",
+"ipa": "ʔovʁˈim lahaliχˈa. tˈen ladˈofek laʁˈedet.",
+"heard": "עוברים להליכה, תן לדופק לרדת.",
+"err": 0.0
+},
+"walk.go2": {
+"sig": "d4da916533a5",
+"text": "הוֹלְכִים. לִנְשׁוֹם עָמוֹק, לְשַׁחְרֵר כְּתֵפַיִם.",
+"ipa": "holχˈim. linʃˈom ʔamˈok, leʃaχʁˈeʁ ktefˈajim.",
+"heard": "הולכים לנשום עמוק לשחרר כתפיים.",
+"err": 0.0
+},
+"half": {
+"sig": "822a864af271",
+"text": "עָבַרְנוּ חֲצִי דֶּרֶךְ. כׇּל הַכָּבוֹד.",
+"ipa": "ʔavˈaʁnu χatsˈi dˈeʁeχ. kˈol hakavˈod.",
+"heard": "הבאנו חצי דרך.  כל הכבוד.",
+"err": 0.13
+},
+"cool.start": {
+"sig": "43d6e798a923",
+"text": "זֶהוּ, סִיַּמְנוּ לָרוּץ. חָמֵשׁ דַּקּוֹת הֲלִיכָה רְגוּעָה.",
+"ipa": "zˈehu, sijˈamnu laʁˈuts. χamˈeʃ dakˈot haliχˈa ʁeɡuʔˈa.",
+"heard": "זהו, סיימנו לרוץ, 5 דקות הליכה רגועה.",
+"err": 0.0
+},
+"done": {
+"sig": "5a9af270b9f9",
+"text": "סִיַּמְתָּ. כׇּל הַכָּבוֹד. סַמֵּן לִי אֵיךְ הָיָה.",
+"ipa": "sijˈamta. kˈol hakavˈod. samˈen lˈi ʔˈejχ hajˈa.",
+"heard": "סיימת.  כל הכבוד. סמן לי איך היה.",
+"err": 0.0
+},
+"hr.slow": {
+"sig": "f2119661ddd3",
+"text": "הַדּוֹפֶק עָלָה. תָּאֵט קְצָת.",
+"ipa": "hadˈofek ʔalˈa. taʔˈet ktsˈat.",
+"heard": "הדופק עלה, תעט קצת.",
+"err": 0.08
+},
+"hr.slow2": {
+"sig": "7e1e74c9258a",
+"text": "הַדּוֹפֶק עֲדַיִן גָּבוֹהַּ. תָּאֵט עוֹד קְצָת.",
+"ipa": "hadˈofek ʔadˈajin ɡavoˈa. taʔˈet ʔˈod ktsˈat.",
+"heard": "הדופק עדיין גבוה, טייט עוד קצת.",
+"err": 0.11
+},
+"hr.high": {
+"sig": "13bca95d2945",
+"text": "הַדּוֹפֶק גָּבוֹהַּ מִדַּי. עוֹבְרִים לַהֲלִיכָה.",
+"ipa": "hadˈofek ɡavoˈa midˈaj. ʔovʁˈim lahaliχˈa.",
+"heard": "הדופק גבוה מדי, עוברים להליכה.",
+"err": 0.0
+},
+"hr.wait": {
+"sig": "1e0b25259475",
+"text": "הַדּוֹפֶק עוֹד לֹא יָרַד. מַמְשִׁיכִים לָלֶכֶת עוֹד קְצָת.",
+"ipa": "hadˈofek ʔˈod lˈo jaʁˈad. mamʃiχˈim lalˈeχet ʔˈod ktsˈat.",
+"heard": "הדופק עוד לא ירד, ממשיכים ללכת עוד קצת.",
+"err": 0.0
+},
+"hr.ready": {
+"sig": "7f6127f8a481",
+"text": "הַדּוֹפֶק יָרַד. מִיָּד רָצִים.",
+"ipa": "hadˈofek jaʁˈad. mijˈad ʁatsˈim.",
+"heard": "‫הדופק ירד מיד רצי.",
+"err": 0.09
+},
+"hr.stop": {
+"sig": "ad783fe35bf9",
+"text": "הַדּוֹפֶק לֹא יוֹרֵד גַּם בַּהֲלִיכָה. מְסַיְּמִים הַיּוֹם בַּהֲלִיכָה רְגוּעָה.",
+"ipa": "hadˈofek lˈo joʁˈed ɡˈam bahaliχˈa. mesajmˈim hajˈom bahaliχˈa ʁeɡuʔˈa.",
+"heard": "הדופק לא יורד גם בהליכה.  מסיימים היום בהליכה הרגועה.",
+"err": 0.03
+},
+"hr.good": {
+"sig": "5bda5c705136",
+"text": "הַדּוֹפֶק מְצוּיָּן. תַּמְשִׁיךְ כָּכָה.",
+"ipa": "hadˈofek metsujˈan. tamʃˈiχ kˈaχa.",
+"heard": "הדופק מצוין, תמשיך ככה.",
+"err": 0.0
+},
+"hr.lost": {
+"sig": "424dac00dfe0",
+"text": "אֵין לִי דּוֹפֶק מֵהַצָּמִיד. מַמְשִׁיכִים לְפִי הַזְּמַן.",
+"ipa": "ʔˈejn lˈi dˈofek mehatsamˈid. mamʃiχˈim lefˈi hazmˈan.",
+"heard": "אין לי דופק מהצמיד, ממשיכים לפי הזמן.",
+"err": 0.0
+},
+"hr.back": {
+"sig": "461f77d6855d",
+"text": "הַדּוֹפֶק חָזַר.",
+"ipa": "hadˈofek χazˈaʁ.",
+"heard": "‫הדופק חזר.",
+"err": 0.0
+},
+"bonus.ask": {
+"sig": "a9d85ce4e1da",
+"text": "נִרְאֶה שֶׁיֵּשׁ לְךָ עוֹד כּוֹחַ. רוֹצֶה עוֹד סִיבּוּב? לְחַץ עַל הַמָּסָךְ.",
+"ipa": "niʁʔˈe ʃejˈeʃ leχˈa ʔˈod kˈoaχ. ʁotsˈe ʔˈod sibˈuv? leχˈats ʔˈal hamasˈaχ.",
+"heard": "נראה שיש לך עוד כוח, רוצה עוד סיבוב, לחץ על המסך.",
+"err": 0.0
+},
+"bonus.go": {
+"sig": "4238a7f194ff",
+"text": "עוֹד סִיבּוּב אֶחָד. רָצִים.",
+"ipa": "ʔˈod sibˈuv ʔeχˈad. ʁatsˈim.",
+"heard": "עוד סיבוב אחד, רצים.",
+"err": 0.0
+},
+"hard": {
+"sig": "060fba0223ec",
+"text": "בְּסֵדֶר גָּמוּר. עוֹבְרִים לַהֲלִיכָה.",
+"ipa": "besˈedeʁ ɡamˈuʁ. ʔovʁˈim lahaliχˈa.",
+"heard": "בסדר גמור, עוברים להליכה.",
+"err": 0.0
+},
+"hard.end": {
+"sig": "cebd4b2a21d3",
+"text": "מַסְפִּיק לְהַיּוֹם. מְסַיְּמִים בַּהֲלִיכָה רְגוּעָה.",
+"ipa": "maspˈik lehajˈom. mesajmˈim bahaliχˈa ʁeɡuʔˈa.",
+"heard": "מספיק להיום,  מסיימים בהליכה רגועה.",
+"err": 0.0
+},
+"pain": {
+"sig": "c28de585c2dd",
+"text": "מַפְסִיקִים לָרוּץ. הוֹלְכִים לְאַט. אִם כּוֹאֵב גַּם בַּהֲלִיכָה, תַּעֲצוֹר.",
+"ipa": "mafsikˈim laʁˈuts. holχˈim leʔˈat. ʔˈim koʔˈev ɡˈam bahaliχˈa, taʔatsˈoʁ.",
+"heard": "מסיקים לרוץ, הולכים לאט, אם כואב גם בהליכה, תעצור.",
+"err": 0.03
+},
+"pause": {
+"sig": "6e301481e3ba",
+"text": "עָצַרְנוּ.",
+"ipa": "ʔatsˈaʁnu.",
+"heard": "עצם.",
+"err": 0.5
+},
+"resume": {
+"sig": "c33da01e6ad8",
+"text": "מַמְשִׁיכִים.",
+"ipa": "mamʃiχˈim.",
+"heard": "ממשיכים.",
+"err": 0.0
+},
+"gps.lost": {
+"sig": "dfb32f384256",
+"text": "אֵין קְלִיטָה שֶׁל מִיקּוּם כָּרֶגַע.",
+"ipa": "ʔˈejn klitˈa ʃˈel mikˈum kaʁˈeɡa.",
+"heard": "אין קליטה של מיקום כרגע.",
+"err": 0.0
+},
+"tip.0": {
+"sig": "dc05bb0ac5c7",
+"text": "כְּתֵפַיִם רְפוּיוֹת, יָדַיִם מְשׁוּחְרָרוֹת.",
+"ipa": "ktefˈajim ʁefujˈot, jadˈajim meʃuχʁaʁˈot.",
+"heard": "כתפיים רפויות, ידיים משוחררות.",
+"err": 0.0
+},
+"tip.1": {
+"sig": "96ca7c1ef989",
+"text": "צְעָדִים קְצָרִים וְקַלִּים. הָרֶגֶל נוֹחֶתֶת מִתַּחַת לַגּוּף.",
+"ipa": "tseʔadˈim ktsaʁˈim vekalˈim. haʁˈeɡel noχˈetet mitˈaχat laɡˈuf.",
+"heard": "צעדים קצרים וקלים, הרגל נוחתת מתחת לגוף.",
+"err": 0.0
+},
+"tip.2": {
+"sig": "47cf8bfbb438",
+"text": "נַסֵּה לְהַגִּיד מִשְׁפָּט שָׁלֵם בְּקוֹל. אִם קָשֶׁה לְךָ, תָּאֵט.",
+"ipa": "nasˈe lehaɡˈid miʃpˈat ʃalˈem bekˈol. ʔˈim kaʃˈe leχˈa, taʔˈet.",
+"heard": "נסה להגיד משפט שלם מכל, אם קשה לך, תעט.",
+"err": 0.11
+},
+"tip.3": {
+"sig": "deaa179b91a8",
+"text": "מַבָּט קָדִימָה, גַּב זָקוּף.",
+"ipa": "mabˈat kadˈima, ɡˈav zakˈuf.",
+"heard": "מבט קדימה, גז זקוף",
+"err": 0.08
+},
+"tip.4": {
+"sig": "feafc6d9fd31",
+"text": "אֵין מָה לְמַהֵר. הָרִיצָה הָאִיטִּית הִיא זֹאת שֶׁבּוֹנָה אוֹתְךָ.",
+"ipa": "ʔˈejn mˈa lemahˈeʁ. haʁitsˈa haʔitˈit hˈi zˈot ʃebonˈa ʔotχˈa.",
+"heard": "אין מה למהר.  הריצה איטית היא זאת שבונה אותך.",
+"err": 0.04
+},
+"tip.5": {
+"sig": "31b2c16488d7",
+"text": "לִנְשׁוֹם מֵהַבֶּטֶן, בְּקֶצֶב נוֹחַ.",
+"ipa": "linʃˈom mehabˈeten, bekˈetsev nˈoaχ.",
+"heard": "לנשום מהבטן בקצב נוח.",
+"err": 0.0
+},
+"tip.6": {
+"sig": "e3b4c401007c",
+"text": "אַתָּה נִרְאֶה טוֹב. לִשְׁמוֹר עַל הַקֶּצֶב.",
+"ipa": "ʔatˈa niʁʔˈe tˈov. liʃmˈoʁ ʔˈal hakˈetsev.",
+"heard": "אתה נראה טוב לשמור על הקצב.",
+"err": 0.0
+},
+"tip.7": {
+"sig": "a8dffb3f91c9",
+"text": "לְשַׁחְרֵר אֶת הַלֶּסֶת וְאֶת הַיָּדַיִם.",
+"ipa": "leʃaχʁˈeʁ ʔˈet halˈeset veʔˈet hajadˈajim.",
+"heard": "לשחרר את הלסת ואת הידיים.",
+"err": 0.0
+},
+"dur.20": {
+"sig": "3841088b38ec",
+"text": "עֶשְׂרִים שְׁנִיּוֹת.",
+"ipa": "ʔesʁˈim ʃnijˈot.",
+"heard": "20 שניות.",
+"err": 0.0
+},
+"dur.30": {
+"sig": "435acad9ad97",
+"text": "שְׁלוֹשִׁים שְׁנִיּוֹת.",
+"ipa": "ʃloʃˈim ʃnijˈot.",
+"heard": "שלושים שניות.",
+"err": 0.0
+},
+"dur.45": {
+"sig": "78e68f4bc0b0",
+"text": "אַרְבָּעִים וְחָמֵשׁ שְׁנִיּוֹת.",
+"ipa": "ʔaʁbaʔˈim veχamˈeʃ ʃnijˈot.",
+"heard": "ארבעים וחמש שניות.",
+"err": 0.0
+},
+"dur.60": {
+"sig": "6503c7f9cd19",
+"text": "דַּקָּה אַחַת.",
+"ipa": "dakˈa ʔaχˈat.",
+"heard": "דקה אחת.",
+"err": 0.0
+},
+"dur.75": {
+"sig": "12c87a32b07e",
+"text": "דַּקָּה וַחֲמֵשׁ עֶשְׂרֵה שְׁנִיּוֹת.",
+"ipa": "dakˈa vaχamˈeʃ ʔesʁˈe ʃnijˈot.",
+"heard": "דקה וחמש עשרה שניות.",
+"err": 0.0
+},
+"dur.90": {
+"sig": "9bec4b77a071",
+"text": "דַּקָּה וָחֵצִי.",
+"ipa": "dakˈa vaχˈetsi.",
+"heard": "בקו החצי.",
+"err": 0.2
+},
+"dur.120": {
+"sig": "0ed1cd356b7f",
+"text": "שְׁתֵּי דַּקּוֹת.",
+"ipa": "ʃtˈej dakˈot.",
+"heard": "שתי דקות.",
+"err": 0.0
+},
+"dur.150": {
+"sig": "3bfe5766e0a5",
+"text": "שְׁתֵּי דַּקּוֹת וָחֵצִי.",
+"ipa": "ʃtˈej dakˈot vaχˈetsi.",
+"heard": "שתי דקות וחצי.",
+"err": 0.0
+},
+"dur.180": {
+"sig": "d46dfa9f4d77",
+"text": "שָׁלוֹשׁ דַּקּוֹת.",
+"ipa": "ʃalˈoʃ dakˈot.",
+"heard": "שלוש דקות.",
+"err": 0.0
+},
+"dur.240": {
+"sig": "baa85e36f825",
+"text": "אַרְבַּע דַּקּוֹת.",
+"ipa": "ʔˈaʁba dakˈot.",
+"heard": "ארבע דקות.",
+"err": 0.0
+},
+"dur.300": {
+"sig": "98af30c1472a",
+"text": "חָמֵשׁ דַּקּוֹת.",
+"ipa": "χamˈeʃ dakˈot.",
+"heard": "חמש דקות.",
+"err": 0.0
+},
+"dur.360": {
+"sig": "c5443e78a7ef",
+"text": "שֵׁשׁ דַּקּוֹת.",
+"ipa": "ʃˈeʃ dakˈot.",
+"heard": "שש דקות.",
+"err": 0.0
+},
+"dur.420": {
+"sig": "937f7c72bbc5",
+"text": "שֶׁבַע דַּקּוֹת.",
+"ipa": "ʃˈeva dakˈot.",
+"heard": "שבע דקות.",
+"err": 0.0
+},
+"dur.480": {
+"sig": "5c8edfe59d9b",
+"text": "שְׁמוֹנֶה דַּקּוֹת.",
+"ipa": "ʃmˈone dakˈot.",
+"heard": "שמונה דקות.",
+"err": 0.0
+},
+"dur.540": {
+"sig": "6d0dd2f70f2c",
+"text": "תֵּשַׁע דַּקּוֹת.",
+"ipa": "tˈeʃa dakˈot.",
+"heard": "תשע דקות.",
+"err": 0.0
+},
+"dur.600": {
+"sig": "f825cb4c98f8",
+"text": "עֶשֶׂר דַּקּוֹת.",
+"ipa": "ʔˈeseʁ dakˈot.",
+"heard": "10 דקות",
+"err": 0.0
+},
+"dur.720": {
+"sig": "9c73b400ce1c",
+"text": "שְׁתֵּיים עֶשְׂרֵה דַּקּוֹת.",
+"ipa": "ʃtˈejm ʔesʁˈe dakˈot.",
+"heard": "12 דקות.",
+"err": 0.0
+},
+"dur.900": {
+"sig": "46d3882edf71",
+"text": "חֲמֵשׁ עֶשְׂרֵה דַּקּוֹת.",
+"ipa": "χamˈeʃ ʔesʁˈe dakˈot.",
+"heard": "15 דקות.",
+"err": 0.0
+},
+"dur.1080": {
+"sig": "702641a51b9a",
+"text": "שְׁמוֹנֶה עֶשְׂרֵה דַּקּוֹת.",
+"ipa": "ʃmonˈe ʔesʁˈe dakˈot.",
+"heard": "שמונה עשרה דקות.",
+"err": 0.0
+},
+"dur.1200": {
+"sig": "5f0e52148c04",
+"text": "עֶשְׂרִים דַּקּוֹת.",
+"ipa": "ʔesʁˈim dakˈot.",
+"heard": "20 דקות.",
+"err": 0.0
+},
+"dur.1500": {
+"sig": "065256ad723b",
+"text": "עֶשְׂרִים וְחָמֵשׁ דַּקּוֹת.",
+"ipa": "ʔesʁˈim veχamˈeʃ dakˈot.",
+"heard": "25 דקות.",
+"err": 0.0
+},
+"dur.1800": {
+"sig": "2ac1241479a1",
+"text": "שְׁלוֹשִׁים דַּקּוֹת.",
+"ipa": "ʃloʃˈim dakˈot.",
+"heard": "שלושים דקות.",
+"err": 0.0
+},
+"dur.2100": {
+"sig": "67d18d004a0b",
+"text": "שְׁלוֹשִׁים וְחָמֵשׁ דַּקּוֹת.",
+"ipa": "ʃloʃˈim veχamˈeʃ dakˈot.",
+"heard": "35 דקות.",
+"err": 0.0
+},
+"dur.2400": {
+"sig": "deea37423188",
+"text": "אַרְבָּעִים דַּקּוֹת.",
+"ipa": "ʔaʁbaʔˈim dakˈot.",
+"heard": "40 דקות.",
+"err": 0.0
+},
+"dur.2700": {
+"sig": "1af0f0a1b9ba",
+"text": "אַרְבָּעִים וְחָמֵשׁ דַּקּוֹת.",
+"ipa": "ʔaʁbaʔˈim veχamˈeʃ dakˈot.",
+"heard": "45 דקות.",
+"err": 0.0
+},
+"dur.3000": {
+"sig": "c8e9c1ae1450",
+"text": "חֲמִישִּׁים דַּקּוֹת.",
+"ipa": "χamiʃˈim dakˈot.",
+"heard": "50 דקות.",
+"err": 0.0
+},
+"dur.3300": {
+"sig": "f291394f1640",
+"text": "חֲמִישִּׁים וְחָמֵשׁ דַּקּוֹת.",
+"ipa": "χamiʃˈim veχamˈeʃ dakˈot.",
+"heard": "חמישים וחמש דקות.",
+"err": 0.0
+},
+"dur.3600": {
+"sig": "892d9c2f897d",
+"text": "שִׁישִּׁים דַּקּוֹת.",
+"ipa": "ʃiʃˈim dakˈot.",
+"heard": "60 דקות.",
+"err": 0.0
+},
+"dur.3900": {
+"sig": "af48ef00bd92",
+"text": "שִׁישִּׁים וְחָמֵשׁ דַּקּוֹת.",
+"ipa": "ʃiʃˈim veχamˈeʃ dakˈot.",
+"heard": "שישים וחמש דקות.",
+"err": 0.0
+},
+"dur.4200": {
+"sig": "1164e3b82794",
+"text": "שִׁבְעִים דַּקּוֹת.",
+"ipa": "ʃivʔˈim dakˈot.",
+"heard": "70 דקות.",
+"err": 0.0
+},
+"dur.4500": {
+"sig": "200e56e2a96a",
+"text": "שִׁבְעִים וְחָמֵשׁ דַּקּוֹת.",
+"ipa": "ʃivʔˈim veχamˈeʃ dakˈot.",
+"heard": "75 דקות.",
+"err": 0.0
+},
+"left.1": {
+"sig": "3dcbc05c2577",
+"text": "נִשְׁאֲרָה עוֹד דַּקָּה אַחַת.",
+"ipa": "niʃʔaʁˈa ʔˈod dakˈa ʔaχˈat.",
+"heard": "נשארה עוד דקה אחת.",
+"err": 0.0
+},
+"left.2": {
+"sig": "91c635d4bd74",
+"text": "נִשְׁאֲרוּ עוֹד שְׁתֵּי דַּקּוֹת.",
+"ipa": "niʃʔaʁˈu ʔˈod ʃtˈej dakˈot.",
+"heard": "נשארו עוד שתי דקות.",
+"err": 0.0
+},
+"left.3": {
+"sig": "9916de1e0361",
+"text": "נִשְׁאֲרוּ עוֹד שָׁלוֹשׁ דַּקּוֹת.",
+"ipa": "niʃʔaʁˈu ʔˈod ʃalˈoʃ dakˈot.",
+"heard": "נשארו עוד שלוש דקות.",
+"err": 0.0
+},
+"left.5": {
+"sig": "6fbde96fbfc8",
+"text": "נִשְׁאֲרוּ עוֹד חָמֵשׁ דַּקּוֹת.",
+"ipa": "niʃʔaʁˈu ʔˈod χamˈeʃ dakˈot.",
+"heard": "נשארו עוד חמש דקות.",
+"err": 0.0
+},
+"left.10": {
+"sig": "850b8bbedd5b",
+"text": "נִשְׁאֲרוּ עוֹד עֶשֶׂר דַּקּוֹת.",
+"ipa": "niʃʔaʁˈu ʔˈod ʔˈeseʁ dakˈot.",
+"heard": "נשארו עוד עשר דקות.",
+"err": 0.0
+},
+"left.15": {
+"sig": "be85c427eef7",
+"text": "נִשְׁאֲרוּ עוֹד חֲמֵשׁ עֶשְׂרֵה דַּקּוֹת.",
+"ipa": "niʃʔaʁˈu ʔˈod χamˈeʃ ʔesʁˈe dakˈot.",
+"heard": "נשארו עוד 15 דקות.",
+"err": 0.0
+},
+"left.20": {
+"sig": "044fe72d04e8",
+"text": "נִשְׁאֲרוּ עוֹד עֶשְׂרִים דַּקּוֹת.",
+"ipa": "niʃʔaʁˈu ʔˈod ʔesʁˈim dakˈot.",
+"heard": "נשארו עוד 20 דקות.",
+"err": 0.0
+},
+"left.30": {
+"sig": "5572e87e8491",
+"text": "נִשְׁאֲרוּ עוֹד שְׁלוֹשִׁים דַּקּוֹת.",
+"ipa": "niʃʔaʁˈu ʔˈod ʃloʃˈim dakˈot.",
+"heard": "נשארו עוד 30 דקות.",
+"err": 0.0
+},
+"rep.1": {
+"sig": "d3a0a490ad73",
+"text": "סִיבּוּב רִאשׁוֹן.",
+"ipa": "sibˈuv ʁiʃˈon.",
+"heard": "סיבוב ראשון",
+"err": 0.0
+},
+"rep.2": {
+"sig": "e996b15b6002",
+"text": "סִיבּוּב שֵׁנִי.",
+"ipa": "sibˈuv ʃenˈi.",
+"heard": "סיבוב שני",
+"err": 0.0
+},
+"rep.3": {
+"sig": "aa9259e6385a",
+"text": "סִיבּוּב שְׁלִישִׁי.",
+"ipa": "sibˈuv ʃliʃˈi.",
+"heard": "סיבוב שלישי",
+"err": 0.0
+},
+"rep.4": {
+"sig": "d6e4132b7485",
+"text": "סִיבּוּב רְבִיעִי.",
+"ipa": "sibˈuv ʁeviʔˈi.",
+"heard": "סיבוב רביעי",
+"err": 0.0
+},
+"rep.5": {
+"sig": "d606d7691916",
+"text": "סִיבּוּב חֲמִישִׁי.",
+"ipa": "sibˈuv χamiʃˈi.",
+"heard": "סיבוב חמישי",
+"err": 0.0
+},
+"rep.6": {
+"sig": "0fbe08e3732c",
+"text": "סִיבּוּב שִׁישִּׁי.",
+"ipa": "sibˈuv ʃiʃˈi.",
+"heard": "סיבוב שישי.",
+"err": 0.0
+},
+"rep.7": {
+"sig": "6558f3c648fe",
+"text": "סִיבּוּב שְׁבִיעִי.",
+"ipa": "sibˈuv ʃviʔˈi.",
+"heard": "סיבוב שביעי",
+"err": 0.0
+},
+"rep.8": {
+"sig": "1181e3afdb1a",
+"text": "סִיבּוּב שְׁמִינִי.",
+"ipa": "sibˈuv ʃminˈi.",
+"heard": "ציבור שמיני",
+"err": 0.33
+},
+"rep.9": {
+"sig": "b038b960c79c",
+"text": "סִיבּוּב תְּשִׁיעִי.",
+"ipa": "sibˈuv teʃiʔˈi.",
+"heard": "סיבוב תשיעי.",
+"err": 0.0
+},
+"rep.10": {
+"sig": "b6dc08e7af8b",
+"text": "סִיבּוּב עֲשִׂירִי.",
+"ipa": "sibˈuv ʔasiʁˈi.",
+"heard": "סיבוב עשירי",
+"err": 0.0
+},
+"rep.11": {
+"sig": "a24fb8377d8d",
+"text": "סִיבּוּב אַחַת עֶשְׂרֵה.",
+"ipa": "sibˈuv ʔaχˈat ʔesʁˈe.",
+"heard": "סיבוב 11",
+"err": 0.0
+},
+"rep.12": {
+"sig": "a97d09c60674",
+"text": "סִיבּוּב שְׁתֵּיים עֶשְׂרֵה.",
+"ipa": "sibˈuv ʃtˈejm ʔesʁˈe.",
+"heard": "סיבוב 12.",
+"err": 0.0
+},
+"km.1": {
+"sig": "a824ceba5f15",
+"text": "עָבַרְתָּ קִילוֹמֶטֶר אֶחָד.",
+"ipa": "ʔavˈaʁta kilomˈeteʁ ʔeχˈad.",
+"heard": "עברת קילומטר אחד.",
+"err": 0.0
+},
+"km.2": {
+"sig": "1cbda3ee05f4",
+"text": "עָבַרְתָּ שְׁנֵי קִילוֹמֶטְרִים.",
+"ipa": "ʔavˈaʁta ʃnˈej kilomˈetʁim.",
+"heard": "עברת שני קילומטרים.",
+"err": 0.0
+},
+"km.3": {
+"sig": "5768c7121541",
+"text": "עָבַרְתָּ שְׁלוֹשָׁה קִילוֹמֶטְרִים.",
+"ipa": "ʔavˈaʁta ʃloʃˈa kilomˈetʁim.",
+"heard": "עברת שלושה קילומטרים.",
+"err": 0.0
+},
+"km.4": {
+"sig": "b79f12745e0f",
+"text": "עָבַרְתָּ אַרְבָּעָה קִילוֹמֶטְרִים.",
+"ipa": "ʔavˈaʁta ʔaʁbaʔˈa kilomˈetʁim.",
+"heard": "עברת ארבעה קילומטרים.",
+"err": 0.0
+},
+"km.5": {
+"sig": "a86b7ad5a31a",
+"text": "עָבַרְתָּ חֲמִשָּׁה קִילוֹמֶטְרִים.",
+"ipa": "ʔavˈaʁta χamiʃˈa kilomˈetʁim.",
+"heard": "עברת חמישה קילומטרים.",
+"err": 0.0
+},
+"km.6": {
+"sig": "4a461c3253b1",
+"text": "עָבַרְתָּ שִׁשָּׁה קִילוֹמֶטְרִים.",
+"ipa": "ʔavˈaʁta ʃiʃˈa kilomˈetʁim.",
+"heard": "עבדת שישה קילומטרים.",
+"err": 0.08
+},
+"km.7": {
+"sig": "5de7903b5142",
+"text": "עָבַרְתָּ שִׁבְעָה קִילוֹמֶטְרִים.",
+"ipa": "ʔavˈaʁta ʃivʔˈa kilomˈetʁim.",
+"heard": "עברת 7 קילומטרים.",
+"err": 0.07
+},
+"km.8": {
+"sig": "6e3458559673",
+"text": "עָבַרְתָּ שְׁמוֹנָה קִילוֹמֶטְרִים.",
+"ipa": "ʔavˈaʁta ʃmonˈa kilomˈetʁim.",
+"heard": "עברת 8 קילומטרים.",
+"err": 0.0
+},
+"km.9": {
+"sig": "af873c160764",
+"text": "עָבַרְתָּ תִּשְׁעָה קִילוֹמֶטְרִים.",
+"ipa": "ʔavˈaʁta tiʃʔˈa kilomˈetʁim.",
+"heard": "עברת תשעה קילומטרים.",
+"err": 0.0
+},
+"km.10": {
+"sig": "95f7696f6e8c",
+"text": "עָבַרְתָּ עֲשָׂרָה קִילוֹמֶטְרִים.",
+"ipa": "ʔavˈaʁta ʔasaʁˈa kilomˈetʁim.",
+"heard": "עברת עשרה קילומטרים.",
+"err": 0.0
+},
+"km.11": {
+"sig": "afb197b1f3c0",
+"text": "עָבַרְתָּ אַחַד עָשָׂר קִילוֹמֶטֶר.",
+"ipa": "ʔavˈaʁta ʔaχˈad ʔasˈaʁ kilomˈeteʁ.",
+"heard": "עברת עד עשר קילומטר.",
+"err": 0.13
+},
+"km.12": {
+"sig": "7ceb57e1d235",
+"text": "עָבַרְתָּ שְׁנֵיים עָשָׂר קִילוֹמֶטֶר.",
+"ipa": "ʔavˈaʁta ʃnˈejm ʔasˈaʁ kilomˈeteʁ.",
+"heard": "עברת 12 קילומטר.",
+"err": 0.13
+},
+"km.13": {
+"sig": "56aa528bb472",
+"text": "עָבַרְתָּ שְׁלוֹשָׁה עָשָׂר קִילוֹמֶטֶר.",
+"ipa": "ʔavˈaʁta ʃloʃˈa ʔasˈaʁ kilomˈeteʁ.",
+"heard": "עברת שלושה עשה קילומטר.",
+"err": 0.06
+},
+"km.14": {
+"sig": "7cf851892b60",
+"text": "עָבַרְתָּ אַרְבָּעָה עָשָׂר קִילוֹמֶטֶר.",
+"ipa": "ʔavˈaʁta ʔaʁbaʔˈa ʔasˈaʁ kilomˈeteʁ.",
+"heard": "עברת 14 קילומטר.",
+"err": 0.12
+},
+"km.15": {
+"sig": "91654d92b1df",
+"text": "עָבַרְתָּ חֲמִשָּׁה עָשָׂר קִילוֹמֶטֶר.",
+"ipa": "ʔavˈaʁta χamiʃˈa ʔasˈaʁ kilomˈeteʁ.",
+"heard": "עברת 15 קילומטר.",
+"err": 0.12
+},
+"km.16": {
+"sig": "cd1cdb8af7e0",
+"text": "עָבַרְתָּ שִׁשָּׁה עָשָׂר קִילוֹמֶטֶר.",
+"ipa": "ʔavˈaʁta ʃiʃˈa ʔasˈaʁ kilomˈeteʁ.",
+"heard": "עברת 16 קילומטר.",
+"err": 0.13
+},
+"km.17": {
+"sig": "0da311750c64",
+"text": "עָבַרְתָּ שִׁבְעָה עָשָׂר קִילוֹמֶטֶר.",
+"ipa": "ʔavˈaʁta ʃivʔˈa ʔasˈaʁ kilomˈeteʁ.",
+"heard": "עברת שבעה עשה קילומטר.",
+"err": 0.06
+},
+"km.18": {
+"sig": "9c259846ee49",
+"text": "עָבַרְתָּ שְׁמוֹנָה עָשָׂר קִילוֹמֶטֶר.",
+"ipa": "ʔavˈaʁta ʃmonˈa ʔasˈaʁ kilomˈeteʁ.",
+"heard": "עברת שמונה עשה קילומטר.",
+"err": 0.06
+},
+"km.19": {
+"sig": "c0bf50f03bbb",
+"text": "עָבַרְתָּ תִּשְׁעָה עָשָׂר קִילוֹמֶטֶר.",
+"ipa": "ʔavˈaʁta tiʃʔˈa ʔasˈaʁ kilomˈeteʁ.",
+"heard": "עבדה תשעה עשר קילומטר.",
+"err": 0.12
+},
+"km.20": {
+"sig": "4e7c2df239c9",
+"text": "עָבַרְתָּ עֶשְׂרִים קִילוֹמֶטֶר.",
+"ipa": "ʔavˈaʁta ʔesʁˈim kilomˈeteʁ.",
+"heard": "עברת 20 קילומטר.",
+"err": 0.0
+},
+"km.21": {
+"sig": "0ea9be8bc059",
+"text": "עָבַרְתָּ עֶשְׂרִים וְאֶחָד קִילוֹמֶטֶר.",
+"ipa": "ʔavˈaʁta ʔesʁˈim veʔeχˈad kilomˈeteʁ.",
+"heard": "עברת 21 קילומטר.",
+"err": 0.06
+},
+"pace.210": {
+"sig": "12a7ba7b83da",
+"text": "הַקֶּצֶב, שָׁלוֹשׁ דַּקּוֹת וָחֵצִי לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʃalˈoʃ dakˈot vaχˈetsi lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.220": {
+"sig": "313c648cb4ff",
+"text": "הַקֶּצֶב, שָׁלוֹשׁ דַּקּוֹת וְאַרְבָּעִים שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʃalˈoʃ dakˈot veʔaʁbaʔˈim ʃnijˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.230": {
+"sig": "627825fc65fe",
+"text": "הַקֶּצֶב, שָׁלוֹשׁ דַּקּוֹת וַחֲמִישִּׁים שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʃalˈoʃ dakˈot vaχamiʃˈim ʃnijˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.240": {
+"sig": "0d93b20a6de6",
+"text": "הַקֶּצֶב, אַרְבַּע דַּקּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʔˈaʁba dakˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.250": {
+"sig": "ceb80c4fa83b",
+"text": "הַקֶּצֶב, אַרְבַּע דַּקּוֹת וְעֶשֶׂר שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʔˈaʁba dakˈot veʔˈeseʁ ʃnijˈot lekilomˈeteʁ.",
+"heard": "הקצב 4 דקות ו-10 שניות לקילומטר.",
+"err": 0.0
+},
+"pace.260": {
+"sig": "d947740faeb6",
+"text": "הַקֶּצֶב, אַרְבַּע דַּקּוֹת וְעֶשְׂרִים שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʔˈaʁba dakˈot veʔesʁˈim ʃnijˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.270": {
+"sig": "295e1abdd1c5",
+"text": "הַקֶּצֶב, אַרְבַּע דַּקּוֹת וָחֵצִי לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʔˈaʁba dakˈot vaχˈetsi lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.280": {
+"sig": "1ac0fbd30994",
+"text": "הַקֶּצֶב, אַרְבַּע דַּקּוֹת וְאַרְבָּעִים שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʔˈaʁba dakˈot veʔaʁbaʔˈim ʃnijˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.290": {
+"sig": "4cdb1bb76361",
+"text": "הַקֶּצֶב, אַרְבַּע דַּקּוֹת וַחֲמִישִּׁים שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʔˈaʁba dakˈot vaχamiʃˈim ʃnijˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.300": {
+"sig": "db23563384e0",
+"text": "הַקֶּצֶב, חָמֵשׁ דַּקּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, χamˈeʃ dakˈot lekilomˈeteʁ.",
+"heard": "הקצב 5 דקות לקילומטר.",
+"err": 0.0
+},
+"pace.310": {
+"sig": "f2371b67f0fa",
+"text": "הַקֶּצֶב, חָמֵשׁ דַּקּוֹת וְעֶשֶׂר שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, χamˈeʃ dakˈot veʔˈeseʁ ʃnijˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.320": {
+"sig": "95d6bcae640f",
+"text": "הַקֶּצֶב, חָמֵשׁ דַּקּוֹת וְעֶשְׂרִים שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, χamˈeʃ dakˈot veʔesʁˈim ʃnijˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.330": {
+"sig": "a6876ef6065b",
+"text": "הַקֶּצֶב, חָמֵשׁ דַּקּוֹת וָחֵצִי לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, χamˈeʃ dakˈot vaχˈetsi lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.340": {
+"sig": "b1eebe57789b",
+"text": "הַקֶּצֶב, חָמֵשׁ דַּקּוֹת וְאַרְבָּעִים שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, χamˈeʃ dakˈot veʔaʁbaʔˈim ʃnijˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.350": {
+"sig": "615ca58c843c",
+"text": "הַקֶּצֶב, חָמֵשׁ דַּקּוֹת וַחֲמִישִּׁים שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, χamˈeʃ dakˈot vaχamiʃˈim ʃnijˈot lekilomˈeteʁ.",
+"heard": "הקצב 5 דקות ו-50 שניות לקילומטר.",
+"err": 0.0
+},
+"pace.360": {
+"sig": "d2405f37b9a9",
+"text": "הַקֶּצֶב, שֵׁשׁ דַּקּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʃˈeʃ dakˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.370": {
+"sig": "188250189a20",
+"text": "הַקֶּצֶב, שֵׁשׁ דַּקּוֹת וְעֶשֶׂר שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʃˈeʃ dakˈot veʔˈeseʁ ʃnijˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.380": {
+"sig": "9993fb6c2886",
+"text": "הַקֶּצֶב, שֵׁשׁ דַּקּוֹת וְעֶשְׂרִים שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʃˈeʃ dakˈot veʔesʁˈim ʃnijˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.390": {
+"sig": "c1de34b40f92",
+"text": "הַקֶּצֶב, שֵׁשׁ דַּקּוֹת וָחֵצִי לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʃˈeʃ dakˈot vaχˈetsi lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.400": {
+"sig": "6ca0b86fb41f",
+"text": "הַקֶּצֶב, שֵׁשׁ דַּקּוֹת וְאַרְבָּעִים שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʃˈeʃ dakˈot veʔaʁbaʔˈim ʃnijˈot lekilomˈeteʁ.",
+"heard": "הקצב 6 דקות ו-40 שניות לקילומטר.",
+"err": 0.0
+},
+"pace.410": {
+"sig": "f4b37e50103f",
+"text": "הַקֶּצֶב, שֵׁשׁ דַּקּוֹת וַחֲמִישִּׁים שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʃˈeʃ dakˈot vaχamiʃˈim ʃnijˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.420": {
+"sig": "ba52594ee814",
+"text": "הַקֶּצֶב, שֶׁבַע דַּקּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʃˈeva dakˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.430": {
+"sig": "721d28954e77",
+"text": "הַקֶּצֶב, שֶׁבַע דַּקּוֹת וְעֶשֶׂר שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʃˈeva dakˈot veʔˈeseʁ ʃnijˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.440": {
+"sig": "eaa75fb1ae9a",
+"text": "הַקֶּצֶב, שֶׁבַע דַּקּוֹת וְעֶשְׂרִים שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʃˈeva dakˈot veʔesʁˈim ʃnijˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.450": {
+"sig": "28b3fc349c5e",
+"text": "הַקֶּצֶב, שֶׁבַע דַּקּוֹת וָחֵצִי לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʃˈeva dakˈot vaχˈetsi lekilomˈeteʁ.",
+"heard": "הקצב 7 דקות וחצי לקילומטר.",
+"err": 0.0
+},
+"pace.460": {
+"sig": "0807aa0dc79b",
+"text": "הַקֶּצֶב, שֶׁבַע דַּקּוֹת וְאַרְבָּעִים שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʃˈeva dakˈot veʔaʁbaʔˈim ʃnijˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.470": {
+"sig": "a8b79a002767",
+"text": "הַקֶּצֶב, שֶׁבַע דַּקּוֹת וַחֲמִישִּׁים שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʃˈeva dakˈot vaχamiʃˈim ʃnijˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.480": {
+"sig": "dc69cbdfaaf8",
+"text": "הַקֶּצֶב, שְׁמוֹנֶה דַּקּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʃmˈone dakˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.490": {
+"sig": "fc2d99b3471c",
+"text": "הַקֶּצֶב, שְׁמוֹנֶה דַּקּוֹת וְעֶשֶׂר שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʃmˈone dakˈot veʔˈeseʁ ʃnijˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.500": {
+"sig": "ba42d359664b",
+"text": "הַקֶּצֶב, שְׁמוֹנֶה דַּקּוֹת וְעֶשְׂרִים שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʃmˈone dakˈot veʔesʁˈim ʃnijˈot lekilomˈeteʁ.",
+"heard": "הקצב 8 דקות ו-20 שניות לקילומטר.",
+"err": 0.0
+},
+"pace.510": {
+"sig": "16d5ce948249",
+"text": "הַקֶּצֶב, שְׁמוֹנֶה דַּקּוֹת וָחֵצִי לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʃmˈone dakˈot vaχˈetsi lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.520": {
+"sig": "93177626d8b8",
+"text": "הַקֶּצֶב, שְׁמוֹנֶה דַּקּוֹת וְאַרְבָּעִים שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʃmˈone dakˈot veʔaʁbaʔˈim ʃnijˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.530": {
+"sig": "9912940c2c15",
+"text": "הַקֶּצֶב, שְׁמוֹנֶה דַּקּוֹת וַחֲמִישִּׁים שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʃmˈone dakˈot vaχamiʃˈim ʃnijˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.540": {
+"sig": "cd21a35681b5",
+"text": "הַקֶּצֶב, תֵּשַׁע דַּקּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, tˈeʃa dakˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.550": {
+"sig": "1f2e165c417b",
+"text": "הַקֶּצֶב, תֵּשַׁע דַּקּוֹת וְעֶשֶׂר שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, tˈeʃa dakˈot veʔˈeseʁ ʃnijˈot lekilomˈeteʁ.",
+"heard": "הקצב, 9 דקות ו-10 שניות לקילומטר.",
+"err": 0.0
+},
+"pace.560": {
+"sig": "5d14d6793ba6",
+"text": "הַקֶּצֶב, תֵּשַׁע דַּקּוֹת וְעֶשְׂרִים שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, tˈeʃa dakˈot veʔesʁˈim ʃnijˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.570": {
+"sig": "af3c2fef2a3d",
+"text": "הַקֶּצֶב, תֵּשַׁע דַּקּוֹת וָחֵצִי לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, tˈeʃa dakˈot vaχˈetsi lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.580": {
+"sig": "6652513eeaaf",
+"text": "הַקֶּצֶב, תֵּשַׁע דַּקּוֹת וְאַרְבָּעִים שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, tˈeʃa dakˈot veʔaʁbaʔˈim ʃnijˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.590": {
+"sig": "ed52c8813f85",
+"text": "הַקֶּצֶב, תֵּשַׁע דַּקּוֹת וַחֲמִישִּׁים שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, tˈeʃa dakˈot vaχamiʃˈim ʃnijˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.600": {
+"sig": "6da733c35973",
+"text": "הַקֶּצֶב, עֶשֶׂר דַּקּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʔˈeseʁ dakˈot lekilomˈeteʁ.",
+"heard": "הקצב 10 דקות לקילומטר.",
+"err": 0.0
+},
+"pace.610": {
+"sig": "b2e74c1e0d13",
+"text": "הַקֶּצֶב, עֶשֶׂר דַּקּוֹת וְעֶשֶׂר שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʔˈeseʁ dakˈot veʔˈeseʁ ʃnijˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.620": {
+"sig": "7d8c1cb1d070",
+"text": "הַקֶּצֶב, עֶשֶׂר דַּקּוֹת וְעֶשְׂרִים שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʔˈeseʁ dakˈot veʔesʁˈim ʃnijˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.630": {
+"sig": "898dbe896954",
+"text": "הַקֶּצֶב, עֶשֶׂר דַּקּוֹת וָחֵצִי לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʔˈeseʁ dakˈot vaχˈetsi lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.640": {
+"sig": "120508eff77c",
+"text": "הַקֶּצֶב, עֶשֶׂר דַּקּוֹת וְאַרְבָּעִים שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʔˈeseʁ dakˈot veʔaʁbaʔˈim ʃnijˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.650": {
+"sig": "b2b0868359ce",
+"text": "הַקֶּצֶב, עֶשֶׂר דַּקּוֹת וַחֲמִישִּׁים שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʔˈeseʁ dakˈot vaχamiʃˈim ʃnijˈot lekilomˈeteʁ.",
+"heard": "הקצב 10 דקות ו-50 שניות לקילומטר.",
+"err": 0.0
+},
+"pace.660": {
+"sig": "94b288604f28",
+"text": "הַקֶּצֶב, אַחַת עֶשְׂרֵה דַּקּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʔaχˈat ʔesʁˈe dakˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.670": {
+"sig": "5db7024ff271",
+"text": "הַקֶּצֶב, אַחַת עֶשְׂרֵה דַּקּוֹת וְעֶשֶׂר שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʔaχˈat ʔesʁˈe dakˈot veʔˈeseʁ ʃnijˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.680": {
+"sig": "df91f40ccf40",
+"text": "הַקֶּצֶב, אַחַת עֶשְׂרֵה דַּקּוֹת וְעֶשְׂרִים שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʔaχˈat ʔesʁˈe dakˈot veʔesʁˈim ʃnijˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.690": {
+"sig": "b812c1c9aab4",
+"text": "הַקֶּצֶב, אַחַת עֶשְׂרֵה דַּקּוֹת וָחֵצִי לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʔaχˈat ʔesʁˈe dakˈot vaχˈetsi lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.700": {
+"sig": "c0d2df16afd3",
+"text": "הַקֶּצֶב, אַחַת עֶשְׂרֵה דַּקּוֹת וְאַרְבָּעִים שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʔaχˈat ʔesʁˈe dakˈot veʔaʁbaʔˈim ʃnijˈot lekilomˈeteʁ.",
+"heard": "הקצב 11 דקות ו-40 שניות לקילומטר.",
+"err": 0.0
+},
+"pace.710": {
+"sig": "389584a0b236",
+"text": "הַקֶּצֶב, אַחַת עֶשְׂרֵה דַּקּוֹת וַחֲמִישִּׁים שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʔaχˈat ʔesʁˈe dakˈot vaχamiʃˈim ʃnijˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.720": {
+"sig": "b33b8e996fdf",
+"text": "הַקֶּצֶב, שְׁתֵּיים עֶשְׂרֵה דַּקּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʃtˈejm ʔesʁˈe dakˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.730": {
+"sig": "637914a8154b",
+"text": "הַקֶּצֶב, שְׁתֵּיים עֶשְׂרֵה דַּקּוֹת וְעֶשֶׂר שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʃtˈejm ʔesʁˈe dakˈot veʔˈeseʁ ʃnijˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.740": {
+"sig": "7f26175565f3",
+"text": "הַקֶּצֶב, שְׁתֵּיים עֶשְׂרֵה דַּקּוֹת וְעֶשְׂרִים שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʃtˈejm ʔesʁˈe dakˈot veʔesʁˈim ʃnijˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.750": {
+"sig": "2fa35a980f26",
+"text": "הַקֶּצֶב, שְׁתֵּיים עֶשְׂרֵה דַּקּוֹת וָחֵצִי לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʃtˈejm ʔesʁˈe dakˈot vaχˈetsi lekilomˈeteʁ.",
+"heard": "הקצב 12 דקות וחצי לקילומטר.",
+"err": 0.0
+},
+"pace.760": {
+"sig": "0e52e977df41",
+"text": "הַקֶּצֶב, שְׁתֵּיים עֶשְׂרֵה דַּקּוֹת וְאַרְבָּעִים שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʃtˈejm ʔesʁˈe dakˈot veʔaʁbaʔˈim ʃnijˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.770": {
+"sig": "9d5daa3e2b73",
+"text": "הַקֶּצֶב, שְׁתֵּיים עֶשְׂרֵה דַּקּוֹת וַחֲמִישִּׁים שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʃtˈejm ʔesʁˈe dakˈot vaχamiʃˈim ʃnijˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.780": {
+"sig": "609600fd7608",
+"text": "הַקֶּצֶב, שְׁלוֹשׁ עֶשְׂרֵה דַּקּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʃlˈoʃ ʔesʁˈe dakˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.790": {
+"sig": "2c56a1e3a6cb",
+"text": "הַקֶּצֶב, שְׁלוֹשׁ עֶשְׂרֵה דַּקּוֹת וְעֶשֶׂר שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʃlˈoʃ ʔesʁˈe dakˈot veʔˈeseʁ ʃnijˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.800": {
+"sig": "2cf1868d0e7b",
+"text": "הַקֶּצֶב, שְׁלוֹשׁ עֶשְׂרֵה דַּקּוֹת וְעֶשְׂרִים שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʃlˈoʃ ʔesʁˈe dakˈot veʔesʁˈim ʃnijˈot lekilomˈeteʁ.",
+"heard": "הקצב 13 דקות ו-20 שניות לקילומטר.",
+"err": 0.0
+},
+"pace.810": {
+"sig": "b9f0599e3672",
+"text": "הַקֶּצֶב, שְׁלוֹשׁ עֶשְׂרֵה דַּקּוֹת וָחֵצִי לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʃlˈoʃ ʔesʁˈe dakˈot vaχˈetsi lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.820": {
+"sig": "97b449b8fc6c",
+"text": "הַקֶּצֶב, שְׁלוֹשׁ עֶשְׂרֵה דַּקּוֹת וְאַרְבָּעִים שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʃlˈoʃ ʔesʁˈe dakˈot veʔaʁbaʔˈim ʃnijˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.830": {
+"sig": "69989655b2eb",
+"text": "הַקֶּצֶב, שְׁלוֹשׁ עֶשְׂרֵה דַּקּוֹת וַחֲמִישִּׁים שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʃlˈoʃ ʔesʁˈe dakˈot vaχamiʃˈim ʃnijˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.840": {
+"sig": "5a747f4f8e27",
+"text": "הַקֶּצֶב, אַרְבַּע עֶשְׂרֵה דַּקּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʔaʁbˈa ʔesʁˈe dakˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.850": {
+"sig": "b389d633e35f",
+"text": "הַקֶּצֶב, אַרְבַּע עֶשְׂרֵה דַּקּוֹת וְעֶשֶׂר שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʔaʁbˈa ʔesʁˈe dakˈot veʔˈeseʁ ʃnijˈot lekilomˈeteʁ.",
+"heard": "הקצב 14 דקות ו-10 שניות לקילומטר.",
+"err": 0.0
+},
+"pace.860": {
+"sig": "ecabdeb9de05",
+"text": "הַקֶּצֶב, אַרְבַּע עֶשְׂרֵה דַּקּוֹת וְעֶשְׂרִים שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʔaʁbˈa ʔesʁˈe dakˈot veʔesʁˈim ʃnijˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.870": {
+"sig": "3d119adf9881",
+"text": "הַקֶּצֶב, אַרְבַּע עֶשְׂרֵה דַּקּוֹת וָחֵצִי לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʔaʁbˈa ʔesʁˈe dakˈot vaχˈetsi lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.880": {
+"sig": "d2bdd0790889",
+"text": "הַקֶּצֶב, אַרְבַּע עֶשְׂרֵה דַּקּוֹת וְאַרְבָּעִים שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʔaʁbˈa ʔesʁˈe dakˈot veʔaʁbaʔˈim ʃnijˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"pace.890": {
+"sig": "b6d495aa0aab",
+"text": "הַקֶּצֶב, אַרְבַּע עֶשְׂרֵה דַּקּוֹת וַחֲמִישִּׁים שְׁנִיּוֹת לְקִילוֹמֶטֶר.",
+"ipa": "hakˈetsev, ʔaʁbˈa ʔesʁˈe dakˈot vaχamiʃˈim ʃnijˈot lekilomˈeteʁ.",
+"heard": "",
+"err": 0
+},
+"hr.80": {
+"sig": "9c1d590c02ee",
+"text": "דּוֹפֶק שְׁמוֹנִים.",
+"ipa": "dˈofek ʃmonˈim.",
+"heard": "דופק 80",
+"err": 0.0
+},
+"hr.85": {
+"sig": "0b0908ff370d",
+"text": "דּוֹפֶק שְׁמוֹנִים וְחָמֵשׁ.",
+"ipa": "dˈofek ʃmonˈim veχamˈeʃ.",
+"heard": "דופן 85.",
+"err": 0.1
+},
+"hr.90": {
+"sig": "729c8ecf21ab",
+"text": "דּוֹפֶק תִּשְׁעִים.",
+"ipa": "dˈofek tiʃʔˈim.",
+"heard": "דופק תשעי",
+"err": 0.14
+},
+"hr.95": {
+"sig": "d3b998ca4d78",
+"text": "דּוֹפֶק תִּשְׁעִים וְחָמֵשׁ.",
+"ipa": "dˈofek tiʃʔˈim veχamˈeʃ.",
+"heard": "דופק 95.",
+"err": 0.0
+},
+"hr.100": {
+"sig": "51eb2cf511a9",
+"text": "דּוֹפֶק מֵאָה.",
+"ipa": "dˈofek meʔˈa.",
+"heard": "דופק מאה",
+"err": 0.0
+},
+"hr.105": {
+"sig": "c21de8edf221",
+"text": "דּוֹפֶק מֵאָה וְחָמֵשׁ.",
+"ipa": "dˈofek meʔˈa veχamˈeʃ.",
+"heard": "דופק 105.",
+"err": 0.67
+},
+"hr.110": {
+"sig": "d0294092c0a8",
+"text": "דּוֹפֶק מֵאָה וְעֶשֶׂר.",
+"ipa": "dˈofek meʔˈa veʔˈeseʁ.",
+"heard": "דופק מהווסר.",
+"err": 0.33
+},
+"hr.115": {
+"sig": "ff8fb0dcb8ee",
+"text": "דּוֹפֶק מֵאָה וַחֲמֵשׁ עֶשְׂרֵה.",
+"ipa": "dˈofek meʔˈa vaχamˈeʃ ʔesʁˈe.",
+"heard": "דופק מאה וחמש עשרה",
+"err": 0.0
+},
+"hr.120": {
+"sig": "643fbcc7c62f",
+"text": "דּוֹפֶק מֵאָה וְעֶשְׂרִים.",
+"ipa": "dˈofek meʔˈa veʔesʁˈim.",
+"heard": "דופק מאה ועשרה",
+"err": 0.1
+},
+"hr.125": {
+"sig": "12c17b846920",
+"text": "דּוֹפֶק מֵאָה עֶשְׂרִים וְחָמֵשׁ.",
+"ipa": "dˈofek meʔˈa ʔesʁˈim veχamˈeʃ.",
+"heard": "דופק מה-25.",
+"err": 0.08
+},
+"hr.130": {
+"sig": "e18e554c530f",
+"text": "דּוֹפֶק מֵאָה וּשְׁלוֹשִׁים.",
+"ipa": "dˈofek meʔˈa uʃloʃˈim.",
+"heard": "דופק 130.",
+"err": 0.7
+},
+"hr.135": {
+"sig": "f932f7ae2681",
+"text": "דּוֹפֶק מֵאָה שְׁלוֹשִׁים וְחָמֵשׁ.",
+"ipa": "dˈofek meʔˈa ʃloʃˈim veχamˈeʃ.",
+"heard": "דופק 135.",
+"err": 0.77
+},
+"hr.140": {
+"sig": "ee72fd9e0d41",
+"text": "דּוֹפֶק מֵאָה וְאַרְבָּעִים.",
+"ipa": "dˈofek meʔˈa veʔaʁbaʔˈim.",
+"heard": "דופק 140.",
+"err": 0.73
+},
+"hr.145": {
+"sig": "4b4ec39f377d",
+"text": "דּוֹפֶק מֵאָה אַרְבָּעִים וְחָמֵשׁ.",
+"ipa": "dˈofek meʔˈa ʔaʁbaʔˈim veχamˈeʃ.",
+"heard": "דופק מ-45.",
+"err": 0.14
+},
+"hr.150": {
+"sig": "71db5cfcdd88",
+"text": "דּוֹפֶק מֵאָה וַחֲמִישִּׁים.",
+"ipa": "dˈofek meʔˈa vaχamiʃˈim.",
+"heard": "דופק 150",
+"err": 0.7
+},
+"hr.155": {
+"sig": "0dbea9057692",
+"text": "דּוֹפֶק מֵאָה חֲמִישִּׁים וְחָמֵשׁ.",
+"ipa": "dˈofek meʔˈa χamiʃˈim veχamˈeʃ.",
+"heard": "דופק מה-55.",
+"err": 0.08
+},
+"hr.160": {
+"sig": "cdc2fbf846a6",
+"text": "דּוֹפֶק מֵאָה וְשִׁישִּׁים.",
+"ipa": "dˈofek meʔˈa veʃiʃˈim.",
+"heard": "דופק 160.",
+"err": 0.67
+},
+"hr.165": {
+"sig": "e9998c433ced",
+"text": "דּוֹפֶק מֵאָה שִׁישִּׁים וְחָמֵשׁ.",
+"ipa": "dˈofek meʔˈa ʃiʃˈim veχamˈeʃ.",
+"heard": "דופק 165.",
+"err": 0.75
+},
+"hr.170": {
+"sig": "c23b95af36c3",
+"text": "דּוֹפֶק מֵאָה וְשִׁבְעִים.",
+"ipa": "dˈofek meʔˈa veʃivʔˈim.",
+"heard": "דופק 170.",
+"err": 0.7
+},
+"hr.175": {
+"sig": "0e9cfd3ab32c",
+"text": "דּוֹפֶק מֵאָה שִׁבְעִים וְחָמֵשׁ.",
+"ipa": "dˈofek meʔˈa ʃivʔˈim veχamˈeʃ.",
+"heard": "דופק מה-75.",
+"err": 0.08
+},
+"hr.180": {
+"sig": "8512fd51cf30",
+"text": "דּוֹפֶק מֵאָה וּשְׁמוֹנִים.",
+"ipa": "dˈofek meʔˈa uʃmonˈim.",
+"heard": "דופק מאב 80.",
+"err": 0.1
+},
+"hr.185": {
+"sig": "eb0eeee01783",
+"text": "דּוֹפֶק מֵאָה שְׁמוֹנִים וְחָמֵשׁ.",
+"ipa": "dˈofek meʔˈa ʃmonˈim veχamˈeʃ.",
+"heard": "דופק מה-85.",
+"err": 0.08
+},
+"hr.190": {
+"sig": "f87432cd2918",
+"text": "דּוֹפֶק מֵאָה וְתִּשְׁעִים.",
+"ipa": "dˈofek meʔˈa vetiʃʔˈim.",
+"heard": "דופק 190",
+"err": 0.7
+},
+"hr.195": {
+"sig": "cfe5845537a8",
+"text": "דּוֹפֶק מֵאָה תִּשְׁעִים וְחָמֵשׁ.",
+"ipa": "dˈofek meʔˈa tiʃʔˈim veχamˈeʃ.",
+"heard": "דופק 195.",
+"err": 0.77
+},
+"hr.200": {
+"sig": "3f5cd426d913",
+"text": "דּוֹפֶק מָאתַיִם.",
+"ipa": "dˈofek matˈajim.",
+"heard": "דופק מתי?",
+"err": 0.29
+},
+"hr.205": {
+"sig": "a51758a123b3",
+"text": "דּוֹפֶק מָאתַיִם וְחָמֵשׁ.",
+"ipa": "dˈofek matˈajim veχamˈeʃ.",
+"heard": "דופק 205.",
+"err": 0.7
+}
+}
